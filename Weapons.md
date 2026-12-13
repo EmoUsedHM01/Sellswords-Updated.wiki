@@ -237,6 +237,24 @@ This longsword is a true masterpiece, with a blade that is both flexible yet ext
 | Value | 4600 |
 | Skills | Slash, Swing, Riposte, Halfsword, Hammer |
 
+### Named Great Bunt
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_named_orc_cleaver_2h.png"/>
+
+A massive, crudely sharpened shard of metal that makes up for its stunted length through sheer weight. Too heavy to be used effectively by the average human.
+
+| | |
+| --- | --- |
+| Damage | 80 - 100 |
+| Effective against armour | 100% |
+| Ignores armour | 25% |
+| Shield damage | 32 |
+| Chance to hit head | +10% |
+| Durability | 64 |
+| Weight | -26 |
+| Value | 3200 |
+| Skills | Overhead Strike, Slash, Split Shield, Halfsword, Hammer |
+
 ### Named Katar
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_katar_02.png"/>
@@ -319,24 +337,6 @@ A huge one-handed blade with a rough, jagged edge. The Orcs use this for carving
 | Weight | -18 |
 | Value | 3200 |
 | Skills | Slash, Decapitate, Split Shield, Halfsword, Hammer |
-
-### Named Orc Sword 2h
-
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_named_orc_cleaver_2h.png"/>
-
-A massive, crudely sharpened shard of metal that makes up for its stunted length through sheer weight. Too heavy to be used effectively by the average human.
-
-| | |
-| --- | --- |
-| Damage | 80 - 100 |
-| Effective against armour | 100% |
-| Ignores armour | 25% |
-| Shield damage | 32 |
-| Chance to hit head | +10% |
-| Durability | 64 |
-| Weight | -26 |
-| Value | 3200 |
-| Skills | Overhead Strike, Slash, Split Shield, Halfsword, Hammer |
 
 ## Legendary weapons
 

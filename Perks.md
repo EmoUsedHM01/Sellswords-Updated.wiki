@@ -82,7 +82,7 @@ You have learned to block blows with your weapon.
 
 - On a success, you receive only **40%** of the attack's damage. Otherwise gain between **0-20%** damage reduction based on the result.
 
-**Found in:** Veteran tree, tier 5
+**Found in:** Sellsword background; Veteran tree, tier 5
 
 **Used by enemies:** Hashshashin, Hedge Knight, Knight, Knight Commander, Lindwurm Slayer, Mercenary, Sellsword, Sellsword Veteran
 
@@ -500,9 +500,7 @@ You have become skilled in blocking blows with your weapon.
 
 - On a success, you receive only **35%** of the attack's damage. Otherwise gain between **0-30%** damage reduction based on the result.
 
-**Found in:** Sellsword background
-
-**Used by enemies:** Baron, Hashshashin, Hedge Knight, Knight, Knight Commander
+**Only used by enemies:** Baron, Hashshashin, Hedge Knight, Knight, Knight Commander
 
 ### Skullsplitter
 

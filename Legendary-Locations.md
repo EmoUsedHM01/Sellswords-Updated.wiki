@@ -2,6 +2,8 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 ## Rival Company’s Tower
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/brushes/legend_ranger_tower.png"/>
+
 *A magnificent tower blending into the surroundings without lacking coordination.*
 
 **Terrain:** Forest, Leave Forest, Autumn Forest
@@ -25,6 +27,8 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 ## Fortress of the Warlord
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/brushes/world_orc_camp_04.png"/>
+
 *A mighty fortress made from massive iron wood logs and covered in tribal paintings of war. The bloodthirsty shouts of orcs echoing behind the walls can be heard from afar.*
 
 **Distance from settlements:** at least 30 tiles
@@ -46,6 +50,8 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 ## Kriegsgeist: Castle of Ghastly Screams
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_necro_entities/location/ruins_undead_stronghold.png"/>
+
 *A broken down stronghold, one which wraps you in a bone-deep chill when you gaze upon it.*
 
 **Distance from settlements:** at least 30 tiles
@@ -53,6 +59,8 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 **Loot:** Silverware, Silver Bowl, Signet Ring, White Pearls, Ornate Tome, Jeweled Crown, Gemstones, Golden Chalice, Ancient Gold Coins, Ancient Scroll
 
 ## Yggdrasil
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_dryad_entities/world_entity/location/dryad_legendary_location.png"/>
 
 *An immensely tall ash tree. You can see things climbing between the giant branches as you gaze from afar.*
 
@@ -66,11 +74,15 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 ### Bandit Camp
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/brushes/world_bandit_camp_03.png"/>
+
 *A reinforced encampment built on a ruin castle, where usually a large group of outlaws are assembled by a notorious bandit warlord.*
 
 **Loot:** Furs, Copper Ingots, Cloth Rolls, Salt, Amber Shards, Iron Ingots, Tin Ingots, Gold Ingots, Silverware, Silver Bowl, Signet Ring, Metal Plating Upgrade, Metal Pauldrons Upgrade, Mail Patch Upgrade, Leather Shoulderguards Upgrade, Leather Neckguard Upgrade, Joint Cover Upgrade, Heraldic Plates Upgrade, Double Mail Upgrade, Bread, Beer, Dried Fruits, Ground Grains, Roots and Berries, Pickled Mushrooms, Smoked Ham, Mead, Cured Venison, Goat Cheese
 
 ### Bandit Ruins
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/brushes/world_ruins_bandits.png"/>
 
 *A once proud fortress now lying in ruins, a once bullied peasant now compelled vicious desperado.*
 
