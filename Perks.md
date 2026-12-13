@@ -306,6 +306,8 @@ Harness the power of quick reflexes.
 
 ### Iron-hide
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_56.png" width="48"/>
+
 Thrive in the worst of conditions.
 
 **Passive:**
@@ -396,6 +398,8 @@ Summon unwavering courage in the face of adversity, enhancing your combat prowes
 
 ### Parthian Shot
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_horse_parthian_shot.png" width="48"/>
+
 **Requires: Ranged Weapon**
 
 Master the ancient tactic of the Parthian Shot, allowing you to make a precise ranged attack while retreating, catching your enemies off guard and striking fear into their ranks.
@@ -427,6 +431,8 @@ Learn to persevere in the face of adversity.
 **Used by enemies:** Orc Slaughterer
 
 ### Ravager
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_56.png" width="48"/>
 
 Take advantage of the fear in their eyes.
 
@@ -648,6 +654,8 @@ Master the art of holding your shield where it covers the ones beside you.
 
 ### Trump Card
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_56.png" width="48"/>
+
 This character is quick to understand the fighting style of their opponents, getting better at fighting them as the combat draws on.
 
 **Passive:**
@@ -823,6 +831,8 @@ Grants the user the unsettling ability to exhale a cloud of swarming insects, en
 
 ### Complete Obedience
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_possession.png" width="48"/>
+
 With the repeated saturation of dark magic, this undead has long-gotten used to being a puppet for others.
 
 **Passive:**
@@ -902,6 +912,8 @@ Grants the user the ability to infuse their blood with necromantic energy, facil
 
 ### Infectious Bite
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_violent_decomposition.png" width="48"/>
+
 Weeks, months or even years of not brushing your teeth creates a virulent agent of decay.
 
 **Passive:**
@@ -930,6 +942,8 @@ Grants the user the ability to use their blood as a medium to bind a lost soul t
 **Found in:** Zombie Magic tree, tier 6; Reanimator Magic tree, tier 6
 
 ### Phantasmal Composition
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_vala_warden.png" width="48"/>
 
 As the user blurs between the realms of existence, they become as insubstantial as a fleeting dream, evading attacks with ease.
 
@@ -967,6 +981,8 @@ Drinking milk makes your bones strong, but bathing in the blood of your enemies 
 **Found in:** Ancient Dead tree, tier 3
 
 ### Soul Eater
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_draining_touch.png" width="48"/>
 
 Empowers the wielder, allowing them to draw upon the life force of their foes, consuming their essence with each strike.
 
@@ -1027,6 +1043,8 @@ These Legends perks work differently in Sellswords Updated.
 
 ### Adrenaline
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_37.png" width="48"/>
+
 Seize the initiative!
 
 **Active:**
@@ -1039,6 +1057,8 @@ Seize the initiative!
 
 ### Athlete
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_athlete.png" width="48"/>
+
 A training a day keeps the exhaustion away.
 
 **Passive:**
@@ -1048,6 +1068,8 @@ A training a day keeps the exhaustion away.
 - Picking the perk will also add **Furinkazan** to your perk map.
 
 ### Balance
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_balance.png" width="48"/>
 
 Gain increased defense by balancing your Armor's weight and mobility.
 
@@ -1063,6 +1085,8 @@ Gain increased defense by balancing your Armor's weight and mobility.
 
 ### Ballistics
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_ballistics.png" width="48"/>
+
 Be it wind, a moving target or rain - a practiced archer knows just how the projectiles will fly.
 
 **Passive:**
@@ -1072,6 +1096,8 @@ Be it wind, a moving target or rain - a practiced archer knows just how the proj
 - Gain **2** Ranged Damage per tile of distance between you and your target.
 
 ### Barrage
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_barrage.png" width="48"/>
 
 Make them fight in the shade.
 
@@ -1089,6 +1115,8 @@ Make them fight in the shade.
 
 ### Battleheart
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_battleheart.png" width="48"/>
+
 Wade into the thick of battle, dodging blades from behind and above, aware of all around you at the heart of the battle.
 
 **Passive:**
@@ -1098,6 +1126,8 @@ Wade into the thick of battle, dodging blades from behind and above, aware of al
 - Upgraded version of **Ironside**, immune to **Backstabber**.
 
 ### Bullseye
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_17.png" width="48"/>
 
 Nailed it!
 
@@ -1113,6 +1143,8 @@ Nailed it!
 
 ### Chain Lightning
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_chain_lightning.png" width="48"/>
+
 Unleash an arcing barrage of lightning!
 
 **Active:**
@@ -1127,6 +1159,8 @@ Unleash an arcing barrage of lightning!
 
 ### Cheer on
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_cheer_on.png" width="48"/>
+
 **Requires: Instrument or Banner**
 
 Use your way with song to cheer on an ally!
@@ -1139,6 +1173,8 @@ Use your way with song to cheer on an ally!
 
 ### Conservation
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/conservation_circle.png" width="48"/>
+
 Conduct profane rituals meant to stave off the passage of time, further preserving the means of your craft.
 
 **Passive:**
@@ -1148,6 +1184,8 @@ Conduct profane rituals meant to stave off the passage of time, further preservi
 **Also found in:** Preserver Magic tree, tier 1
 
 ### Crossbow Mastery
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_48.png" width="48"/>
 
 Master crossbows, and learn where to aim best.
 
@@ -1171,6 +1209,8 @@ Ankles, hands, elbows and knees, you've learned how to fight dirty to secure vic
 
 ### Dog Handling
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_dog_handling.png" width="48"/>
+
 You have mastered the art of training dogs. In the heat of battle your hounds will respond and react to your commands.
 
 **Passive:**
@@ -1183,6 +1223,8 @@ You have mastered the art of training dogs. In the heat of battle your hounds wi
 
 ### Dog Whisperer
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_dog_whisperer.png" width="48"/>
+
 You have a way with dogs, the bond you form with them imbues each dog with more confidence and strength, knowing that you are there gives them strength.
 
 **Passive:**
@@ -1190,6 +1232,8 @@ You have a way with dogs, the bond you form with them imbues each dog with more 
 - Grants each dog you unleash the **Colossus**, **Fortified Mind**, **Underdog**, and **Clarity** perks.
 
 ### Duelist
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_41.png" width="48"/>
 
 Become one with your weapon and go for the weak spots!
 
@@ -1205,6 +1249,8 @@ Become one with your weapon and go for the weak spots!
 
 ### Escape Artist
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_escape_artist.png" width="48"/>
+
 Others see it as magic, but your deft hands know better.
 
 **Passive:**
@@ -1218,6 +1264,8 @@ Others see it as magic, but your deft hands know better.
 - Reduces the Action Point cost of breaking yourself and your allies free by **1** and the Fatigue cost by **70%**.
 
 ### Evasion
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_evasion.png" width="48"/>
 
 'Excuse me'
 
@@ -1233,6 +1281,8 @@ Others see it as magic, but your deft hands know better.
 
 ### Fast Adaption
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_33.png" width="48"/>
+
 Adapt to your opponent's moves!
 
 **Passive:**
@@ -1242,6 +1292,8 @@ Adapt to your opponent's moves!
 - Upon landing a hit, the character will also recover 1 Action Point for every stack up to a maximum of 3 and the bonus will be reset. The refund cannot exceed the maximum Action Points.
 
 ### Fearsome
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_27.png" width="48"/>
 
 Make them scatter and flee!
 
@@ -1254,6 +1306,8 @@ Make them scatter and flee!
 - **Does not trigger multiple times from the same attacker on the same target from a single attack**.
 
 ### Footwork
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_25.png" width="48"/>
 
 Work those feet!
 
@@ -1268,6 +1322,8 @@ Work those feet!
 - Costs **3** AP and **10** Fatigue.
 
 ### Freedom of Movement
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_freedom_of_movement.png" width="48"/>
 
 Stand your ground, but be ready to leave if necessary.
 
@@ -1289,6 +1345,8 @@ Stand your ground, but be ready to leave if necessary.
 
 ### Hold Out
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_04.png" width="48"/>
+
 Keep it together!
 
 **Passive:**
@@ -1309,6 +1367,8 @@ Keep it together!
 
 ### Hold the Line
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_hold_the_line.png" width="48"/>
+
 'DON'T LET THEM BREAK THROUGH!'
 
 **Active:**
@@ -1318,6 +1378,8 @@ Keep it together!
 - Costs **5** AP and **20** Fatigue.
 
 ### In the Zone
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_in_the_zone.png" width="48"/>
 
 Use your Armor's blend of protection and mobility to punish your foes mistakes!
 
@@ -1333,6 +1395,8 @@ Use your Armor's blend of protection and mobility to punish your foes mistakes!
 
 ### Indomitable
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_30.png" width="48"/>
+
 'Mountains cannot be moved, nor taken down!'
 
 **Active:**
@@ -1345,6 +1409,8 @@ Use your Armor's blend of protection and mobility to punish your foes mistakes!
 **Also found in:** Ancient Dead tree, tier 7; Embalmed tree, tier 7
 
 ### Inventor's Armaments
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_specialist_inventor.png" width="48"/>
 
 Using your wits and tools, you've managed to create aids, which help you use unwieldy mechanical weapons with skill and dexterity.
 
@@ -1362,6 +1428,8 @@ Using your wits and tools, you've managed to create aids, which help you use unw
 
 ### Ironside
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_ironside.png" width="48"/>
+
 I'm used to it.
 
 **Passive:**
@@ -1369,6 +1437,8 @@ I'm used to it.
 - The defense malus due to being surrounded by opponents is reduced by **5**.
 
 ### Last Stand
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_last_stand.png" width="48"/>
 
 'This is the hill that you will NOT die on!'
 
@@ -1382,6 +1452,8 @@ I'm used to it.
 
 ### Lithe
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_lithe.png" width="48"/>
+
 Specialize in Medium Armour! Not as nimble as some but more lithe than others!
 
 **Passive:**
@@ -1391,6 +1463,8 @@ Specialize in Medium Armour! Not as nimble as some but more lithe than others!
 - Outside this range, the bonus drops exponentially.
 
 ### Muscularity
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_muscularity.png" width="48"/>
 
 **Requires: Melee or Throwing Weapon Attack**
 
@@ -1408,6 +1482,8 @@ Put your full weight into every blow!
 
 ### Net Casting
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_net_casting.png" width="48"/>
+
 Always keep a net handy!
 
 **Active:**
@@ -1421,6 +1497,8 @@ Always keep a net handy!
 - Costs **4** AP and **25** Fatigue.
 
 ### Net Mastery
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_mastery_nets.png" width="48"/>
 
 You've learned advanced net throwing techniques.
 
@@ -1436,6 +1514,8 @@ You've learned advanced net throwing techniques.
 
 ### Overwhelm
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_62.png" width="48"/>
+
 Learn to take advantage of your initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!
 
 **Active/Passive:**
@@ -1450,6 +1530,8 @@ Learn to take advantage of your initiative and prevent the enemy from attacking 
 
 ### Quick Hands
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_39.png" width="48"/>
+
 Looking for this?
 
 **Passive:**
@@ -1459,6 +1541,8 @@ Looking for this?
 - Does not work when swapping a Shield.
 
 ### Reach Advantage
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_19.png" width="48"/>
 
 Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.
 
@@ -1476,6 +1560,8 @@ Learn to use the superior reach of large weapons to keep the enemy from getting 
 
 ### Rebound
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_rebound.png" width="48"/>
+
 Surpass your limits!
 
 **Passive:**
@@ -1483,6 +1569,8 @@ Surpass your limits!
 - Fatigue regeneration is increased by **+5** while over 75% fatigued.
 
 ### Rotation
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_11.png" width="48"/>
 
 Just like dancing with your nan when you were young.
 
@@ -1496,6 +1584,8 @@ Just like dancing with your nan when you were young.
 
 ### Shields Up!
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_shields_up.png" width="48"/>
+
 Drilling your troops in a shieldwall prepares their reaction time to avoid early deaths on the battlefield.
 
 **Passive:**
@@ -1503,6 +1593,8 @@ Drilling your troops in a shieldwall prepares their reaction time to avoid early
 - Taking this perk ensures every mercenary with a shield will use **Shieldwall** or **Fortify** before the start of each battle.
 
 ### Slaughterer
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_slaughterer.png" width="48"/>
 
 A gruesome display, enemies are more likely to lose morale when they witness their allies get split in two.
 
@@ -1515,6 +1607,8 @@ A gruesome display, enemies are more likely to lose morale when they witness the
 - Having the 'Bloodthirsty' trait allows you to trigger an additional positive morale check when killing an enemy.
 
 ### Smackdown
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_smackdown.png" width="48"/>
 
 Use your size and strength to bully your way into a prime position.
 
@@ -1535,6 +1629,8 @@ Use your size and strength to bully your way into a prime position.
 
 ### Spec Throwing
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_50.png" width="48"/>
+
 Master throwing weapons to wound or kill the enemy before they even get close.
 
 **Passive:**
@@ -1546,6 +1642,8 @@ Master throwing weapons to wound or kill the enemy before they even get close.
 - Throwing Spear now ignores the damage reduction from **Shield Expert**.
 
 ### Sundering Strikes
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/sundering_strikes.png" width="48"/>
 
 Learn how to strike best at your targets' Armor to destroy it as fast as possible.
 
@@ -1559,6 +1657,8 @@ Learn how to strike best at your targets' Armor to destroy it as fast as possibl
 
 ### Throw Sand
 
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_throw_sand.png" width="48"/>
+
 It's hard to fight with sand in your eyes.
 
 **Active:**
@@ -1570,6 +1670,8 @@ It's hard to fight with sand in your eyes.
 - Costs **3** AP and **5** Fatigue.
 
 ### Twirl
+
+<img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_twirl.png" width="48"/>
 
 Practice in physical movement with a partner has given the ability to take the lead and move someone's body in a twirling movement.
 

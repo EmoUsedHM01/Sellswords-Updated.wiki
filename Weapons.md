@@ -203,7 +203,26 @@ A sturdy staff with a crystal ball on its tip, it catches the light in mysteriou
 | Value | 6666 |
 | Skills | Bash, Knock Out, Staff Sweep, Riposte |
 
+### Named Arquebus
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/ranged/ssu_arquebus_named_01.png"/>
+
+A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. This model in particular was made with precision and care which befits a true master craftsman. Requires almost a full turn to reload.
+
+| | |
+| --- | --- |
+| Type | Firearm, Two-Handed |
+| Damage | 55 - 75 |
+| Effective against armour | 20% |
+| Ignores armour | 80% |
+| Range | 8 |
+| Durability | 75 |
+| Weight | -14 |
+| Value | 7000 |
+
 ### Named Bastardsword
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/weapons/melee/sword_two_hand_01_named_01.png"/>
 
 This longsword is a true masterpiece, with a blade that is both flexible yet extremely durable.
 
@@ -220,6 +239,8 @@ This longsword is a true masterpiece, with a blade that is both flexible yet ext
 
 ### Named Katar
 
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_katar_02.png"/>
+
 An exquisitely crafted H-shaped horizontal blade sitting above the knuckles. Has a thickened tip that is particularily effective at piercing armor but its construction prevents it from being gripped with two hands.
 
 | | |
@@ -230,21 +251,6 @@ An exquisitely crafted H-shaped horizontal blade sitting above the knuckles. Has
 | Durability | 75 |
 | Value | 3500 |
 | Skills | Stab, Deathblow, Gut |
-
-### Named Matchlock
-
-A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. This model in particular was made with precision and care which befits a true master craftsman. Requires almost a full turn to reload.
-
-| | |
-| --- | --- |
-| Type | Firearm, Two-Handed |
-| Damage | 55 - 75 |
-| Effective against armour | 20% |
-| Ignores armour | 80% |
-| Range | 8 |
-| Durability | 75 |
-| Weight | -14 |
-| Value | 7000 |
 
 ### Named Orc Axe Infantry
 
@@ -334,7 +340,7 @@ A massive, crudely sharpened shard of metal that makes up for its stunted length
 
 ## Legendary weapons
 
-### **Bloodfang Twinblade**
+### Bloodfang Twinblade
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_bone_cleaver.png"/>
 
@@ -358,7 +364,9 @@ The blades can cut through the toughest armor, leaving behind wounds that never 
 | Value | 7500 |
 | Skills | Cleave, Decapitate, Debilitate, Bone Cleaver Slash, Bone Cleaver Flurry, Bone Cleaver Swing |
 
-### **Censer of the Diviner**
+### Censer of the Diviner
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/weapons/melee/miasma_flail_01.png"/>
 
 The Flail of Legend,
 
@@ -379,7 +387,7 @@ You know not what incense the Grand Diviner used to fuel his mad visions, but it
 | Value | 15000 |
 | Skills | Censer Strike, Lash, Censer Castigate |
 
-### **Nature's Judgement**
+### Nature's Judgement
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_earth_hammer.png"/>
 
@@ -403,7 +411,9 @@ Its construction is entwined with living roots and mystical runes that glow with
 | Skills | Earth Hammer Smite, Shatter, Split Shield, Obliterate |
 | Dropped by | Grove Guardian |
 
-### **Obsidian Dagger**
+### Obsidian Dagger
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/weapons/melee/obsidian_dagger_01.png"/>
 
 The Dagger of Legend,
 
@@ -422,7 +432,7 @@ Very curiously, however, blood never seems to dry if it rests upon the obsidian.
 | Value | 15000 |
 | Skills | Stab, Puncture, Deathblow, Gut |
 
-### **Reproach of the Old Gods**
+### Reproach of the Old Gods
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_lightning_sword.png"/>
 
@@ -445,7 +455,7 @@ Held to the touch, one cannot tell if they are being burned or chilled. Magic or
 | Value | 15000 |
 | Skills | Overhead Strike, Split, Swing, Split Shield, Halfsword, Hammer |
 
-### **Specter's Requiem**
+### Specter's Requiem
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_ghost_spear.png"/>
 
@@ -467,7 +477,7 @@ The Spear of Legend,
 | Skills | Ghost Spear Strike, Jab, Reap |
 | Dropped by | Kriegsgeist |
 
-### **Winter's Touch, the Ijirok's Remembrance**
+### Winter's Touch, the Ijirok's Remembrance
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_ice_axe.png"/>
 
