@@ -226,9 +226,11 @@ Master the art of movement!
 
 **Passive:**
 
-- Reduces the Action Point cost of movement skills that end in an attack, **Lunge**, **Great Lunge**, **Strafing Run**, **Into the Fray**, and **Audacious Charge**, by **1** and their Fatigue cost by **50%**.
+- Reduces the Action Point cost of movement skills that end in an attack by **1** and their Fatigue cost by **50%**
 
-**Found in:** Fast tree, tier 4
+- Affects **Lunge**, **Great Lunge**, **Strafing Run**, **Into the Fray**, and **Audacious Charge**.
+
+**Found in:** Fast tree, tier 5
 
 ### Grand Slam
 
