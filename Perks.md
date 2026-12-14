@@ -1051,8 +1051,6 @@ A training a day keeps the exhaustion away.
 
 - Reduce the Fatigue cost of all your skills and movement by a percentage equal to **20%** of your maximum usable Fatigue after gear weight is accounted for.
 
-- Picking the perk will also add **Furinkazan** to your perk map.
-
 ### Balance
 
 <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_balance.png" width="48"/>
@@ -1261,8 +1259,6 @@ Others see it as magic, but your deft hands know better.
 
 - Can only be used if your total armor weight is **30** or less.
 
-- Picking this perk will also add **Furinkazan** to your perk map, which reduces the cost of **Evasion**
-
 - Costs **4** AP and **30** Fatigue.
 
 ### Fast Adaption
@@ -1302,8 +1298,6 @@ Work those feet!
 - Unlocks the **Footwork** skill which allows you to leave a Zone of Control without triggering free attacks by using skillful footwork.
 
 - The Fatigue Cost of the skill increases by **1** for every 1 point of total penalty to maximum Fatigue from head and body Armor above 15, up to a maximum Fatigue Cost of **20**.
-
-- Picking the perk will also add **Furinkazan** to your perk map, which reduces the cost of **Footwork**.
 
 - Costs **3** AP and **10** Fatigue.
 
@@ -1562,8 +1556,6 @@ Just like dancing with your nan when you were young.
 
 - Unlocks the **Rotation** skill which allows two characters to switch places while ignoring Zone of Control, as long as neither character is **Stunned**, **Rooted** or otherwise disabled.
 
-- Picking this perk will also add **Furinkazan** to your perk map, which reduces the cost of **Rotation**
-
 - Costs **3** AP and **25** Fatigue.
 
 ### Shields Up!
@@ -1662,8 +1654,6 @@ Practice in physical movement with a partner has given the ability to take the l
 **Passive:**
 
 - The **Rotation** skill can now target enemies as well as allies. If you don't have **Rotation**, taking this perk will grant you it for as long as you have this perk.
-
-- Picking the perk will also add **Furinkazan** to your perk map, which reduces the cost of **Rotation**.
 
 - Costs **3** AP and **25** Fatigue.
 
