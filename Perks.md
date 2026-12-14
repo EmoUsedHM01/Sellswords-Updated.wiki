@@ -226,11 +226,9 @@ Master the art of movement!
 
 **Passive:**
 
-- Reduce the Action Point cost of **Rotation**, **Footwork**, **Evasion**, **Climb**, and **Audacious Charge** by **1** and reduce Fatigue costs by **50%**
+- Reduces the Action Point cost of movement skills that end in an attack, **Lunge**, **Great Lunge**, **Strafing Run**, **Into the Fray**, and **Audacious Charge**, by **1** and their Fatigue cost by **50%**.
 
-**Found in:** tier 6, added to the perk tree when the character gets Footwork, Athlete, Evasion, Twirl or Rotation
-
-**Used by enemies:** Kriegsgeist, Sellsword, Sellsword Veteran
+**Found in:** Fast tree, tier 4
 
 ### Grand Slam
 
@@ -367,18 +365,6 @@ Straps and belts, the crux of any armor. Knowing how to stay flexible while boun
 - This bonus only applies when the combined weight of head and body Armor is between **20** and **40**.
 
 **Found in:** Medium Armor tree, tier 4; tier 4 of any tree with Lithe
-
-### Navigator
-
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_navigator.png" width="48"/>
-
-Share your expertise in navigation with your allies.
-
-**Passive:**
-
-- Grant **Pathfinder** to all allies adjacent to you at both the start and the end of your turn as long as you are not engaged in melee.
-
-**Found in:** Fast tree, tier 5
 
 ### Once More Into the Breach
 
@@ -1253,7 +1239,7 @@ Others see it as magic, but your deft hands know better.
 
 **Passive:**
 
-- Grants a chance to dodge nets with Ranged Defense.
+- Grants a chance to dodge nets, roots and webs with Ranged Defense.
 
 - At the start of your turn, perform a free **Break Free** action.
 
@@ -1327,15 +1313,13 @@ Stand your ground, but be ready to leave if necessary.
 
 **Passive:**
 
-- Reduces Fatigue cost of **Climb**, **Lunge**, **Footwork**, **Rotation**, **Leap**, **Quick Step**, **Evasion** by **50%**.
+- Reduces Fatigue cost of **Climb**, **Footwork**, **Rotation**, **Leap**, **Quick Step**, **Evasion** by **50%**.
 
 - The Action Point cost of **Climb**, **Footwork** and **Rotation** is reduced by **1**, **Leap** by **3** and **Evasion** by **2**.
 
 - Picking this perk will also add **Tactical Maneuvers** to your perk tree.
 
-- Grants a chance to dodge nets with Ranged Defense.
-
-- At the start of your turn, perform a free **Break Free** action.
+- Grants a chance to dodge nets, roots and webs with Ranged Defense.
 
 - When freeing yourself or allies gain a baseline **99%** chance to succeed in removing rooting effects, such as nets, vines, webs, and ensnarement by some beasts.
 

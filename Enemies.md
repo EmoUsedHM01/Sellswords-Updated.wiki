@@ -503,7 +503,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 120 | 9 | 85 | 140 | 110 | 75 | 55 | 30 | 20 | 0 / 0 | 600 |
 
-**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Assured Conquest, Onslaught, Steadfast, Lone Wolf, Anticipation, Colossus, Stalwart, Last Stand, Nine Lives, Second Wind, Block Training, Discipline, Anchor, Quick Hands, Bullseye, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battleheart, The Guardian, Total Cover, Furinkazan, Relentless
+**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Assured Conquest, Onslaught, Steadfast, Lone Wolf, Anticipation, Colossus, Stalwart, Last Stand, Nine Lives, Second Wind, Block Training, Discipline, Anchor, Quick Hands, Bullseye, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battleheart, The Guardian, Total Cover, Freedom of Movement, Relentless
 
 **Legendary:** Hold Out, Steel Brow, Backstabber
 
@@ -593,7 +593,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 135 | 9 | 100 | 145 | 125 | 75 | 60 | 40 | 30 | 0 / 0 | 750 |
 
-**Perks:** Crippling Strikes, Coup De Grace, Fearsome, Alert, Onslaught, Stalwart, Steadfast, Lone Wolf, Anticipation, Head Hunter, Nine Lives, Block Training, Iron-hide, Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battle Forged, Battleheart, The Guardian, Total Cover, Furinkazan, Hold Out, Steel Brow, Bullseye, Relentless, Lithe, Nimble
+**Perks:** Crippling Strikes, Coup De Grace, Fearsome, Alert, Onslaught, Stalwart, Steadfast, Lone Wolf, Anticipation, Head Hunter, Nine Lives, Block Training, Iron-hide, Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battle Forged, Battleheart, The Guardian, Total Cover, Freedom of Movement, Hold Out, Steel Brow, Bullseye, Relentless, Lithe, Nimble
 
 **Legendary:** Last Stand, Second Wind, Colossus, Backstabber
 
@@ -857,7 +857,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 ### Kriegsgeist
 
-**Perks:** Spec Spear, Spec Polearm, Fast Adaption, Steel Brow, Fearsome, Footwork, Furinkazan, Battleheart
+**Perks:** Spec Spear, Spec Polearm, Fast Adaption, Steel Brow, Fearsome, Footwork, Freedom of Movement, Battleheart
 
 **Legendary:** Devastating Strikes, Crippling Strikes, Bloody Harvest, Colossus
 
