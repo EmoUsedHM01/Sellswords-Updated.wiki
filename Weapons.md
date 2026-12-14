@@ -716,4 +716,4 @@ A heavy metal mining pick, used with both hands to crush troublesome rocks. It's
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.16), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.0.17), edit buildscript/wiki instead of the wiki.*
