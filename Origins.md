@@ -140,7 +140,7 @@ You are running a small trading caravan and have most of your crowns invested in
 
 **Trader:** Get better prices for buying and selling.
 
-**Not a Warrior:** Start with no renown, and gain renown at half the normal rate. Every non-combat recruit gains the Pacifist perk.
+**Not a Warrior:** Start with no renown, and gain renown at half the normal rate. Every non-combat recruit gains the Peaceful perk.
 
 **Bribery:** Pay off human enemies instead of fighting them. Combat backgrounds cost more to hire, peddlers and donkeys cost less.
 
