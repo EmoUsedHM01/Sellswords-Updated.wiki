@@ -151,4 +151,4 @@ Special perks are not part of a normal perk tree. A new recruit has a small chan
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.20), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.0.21), edit buildscript/wiki instead of the wiki.*
