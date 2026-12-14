@@ -9,6 +9,7 @@ Sellswords Updated can be configured from the Mod Options menu (MSU), on the Sel
 | All Loot Drops | Off | When enabled, everything killed in a battle drops its loot as if you had killed it, no matter who made the kill. This includes beasts.<br>Disabled by default. |
 | Enable SSU Dual-Wield Visuals | On | When enabled, characters wielding a weapon in each hand hold them side by side and tilted down in battle, instead of the crossed weapons Legends uses.<br>Enabled by default. |
 | Enable Auto Level | Off | When enabled, a brother who levels up gains every attribute instead of choosing three, each by a smaller amount than usual.<br>Each level gives +2 to +3 Hitpoints, Fatigue, Initiative and Ranged Skill, +2 Melee Skill and +1 to +2 Resolve, Melee Defense and Ranged Defense. Each talent star has a 50% chance to add 1 more.<br>Disabled by default. |
+| Fatigue Recovery Rework | On | When enabled, every character recovers 5 less Fatigue each turn than usual, plus 1 for every 10 points of their current Maximum Fatigue (after armor, weapons and other penalties). For a normal brother that is 10 plus 1 per 10 instead of a flat 15, while enemies with a higher recovery rate keep the difference. Traits, injuries, perks and effects that change Fatigue recovery still apply.<br>Enabled by default. |
 
 
 ---
