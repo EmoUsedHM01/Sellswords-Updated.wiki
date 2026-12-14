@@ -1683,4 +1683,4 @@ Practice in physical movement with a partner has given the ability to take the l
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.17), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.0.18), edit buildscript/wiki instead of the wiki.*

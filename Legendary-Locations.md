@@ -90,4 +90,4 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.16), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.0.18), edit buildscript/wiki instead of the wiki.*
