@@ -506,7 +506,7 @@ Unleash the full potential of your axe with a series of devastating enhancements
 
 - **Chop** deals **+50%** more damage to Hitpoints when hitting the head.
 
-- **Cull** refunds **half** of its Action Point and Fatigue cost when it kills a **Wavering** enemy, and **all** of it when it kills a **Fleeing** one.
+- **Cull** refunds **half** of its Action Point and Fatigue cost when it kills a **Wavering** or **Breaking** enemy, and **all** of it when it kills a **Fleeing** one.
 
 **Found in:** Axe tree, tier 6; tier 6 of any tree with Spec Axe
 

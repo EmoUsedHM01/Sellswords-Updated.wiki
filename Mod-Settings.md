@@ -13,4 +13,4 @@ Sellswords Updated can be configured from the Mod Options menu (MSU), on the Sel
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.19), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.0.21), edit buildscript/wiki instead of the wiki.*
