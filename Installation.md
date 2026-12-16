@@ -4,7 +4,7 @@ Drop the mod's zip inside your data folder (usually something like `*/Steam/stea
 
 ## Required mods
 
-SSU 9.0.22 needs:
+SSU 9.0.23 needs:
 
 - [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases) 20.0.8 or newer. Download both the mod and the assets files, as per the [Legends Installation Instructions](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide)
 - MSU 1.9.0 or newer
