@@ -40,7 +40,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_34.png" width="32"/> Sleeper
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_demon.png" width="32"/> Demon (stronger)
+- Demon (stronger)
 
 ## Sequence: Basilisk
 
@@ -58,8 +58,8 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 
 **Strains:**
 
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_basilisk.png" width="32"/> Drone
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_basilisk_sentry.png" width="32"/> Sentry (stronger)
+- Drone
+- Sentry (stronger)
 
 ## Sequence: Direwolf
 
@@ -78,7 +78,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_26.png" width="32"/> Alpha
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_white_direwolf.png" width="32"/> White (stronger)
+- White (stronger)
 
 ## Sequence: Ghoul
 
@@ -99,7 +99,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_36.png" width="32"/> Glutton
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_skin.png" width="32"/> Skin-Flayer (stronger)
+- Skin-Flayer (stronger)
 
 ## Sequence: Goblin
 
@@ -133,7 +133,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_30.png" width="32"/> Scavenger
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_enraged.png" width="32"/> Enraged (stronger)
+- Enraged (stronger)
 
 ## Sequence: Orc
 
@@ -175,7 +175,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_33.png" width="32"/> Barkskin
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_greenwood.png" width="32"/> Greenwood (stronger)
+- Greenwood (stronger)
 
 ## Sequence: Snake
 
@@ -208,7 +208,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_31.png" width="32"/> Weaver
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_redback.png" width="32"/> Redback (stronger)
+- Redback (stronger)
 
 ## Sequence: Unhold
 
@@ -229,7 +229,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_32.png" width="32"/> Giant
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_rock.png" width="32"/> Mountain (stronger)
+- Mountain (stronger)
 
 ## Sequence: Vampyre
 
@@ -271,7 +271,7 @@ Strains can be obtained by fighting beast factions (this includes orcs and gobli
 **Strains:**
 
 - <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_27.png" width="32"/> Acidity
-- <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_stoll.png" width="32"/> Stoll (stronger)
+- Stoll (stronger)
 
 ## Where to find strains
 
@@ -280,29 +280,29 @@ The chance is per kill and is multiplied by the number of Anatomists in the comp
 | Strain | Dropped by | Chance | Sold by alchemists |
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_34.png" width="32"/> Alp - Sleeper | Alp | 2.5% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_demon.png" width="32"/> Alp - Demon | Demon Alp | 5% | No |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_basilisk.png" width="32"/> Basilisk - Drone | Basilisk Drone | 2.5% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_basilisk_sentry.png" width="32"/> Basilisk - Sentry | Basilisk Sentry | 5% | No |
+|  Alp - Demon | Demon Alp | 5% | No |
+|  Basilisk - Drone | Basilisk Drone | 2.5% | Yes |
+|  Basilisk - Sentry | Basilisk Sentry | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_26.png" width="32"/> Direwolf - Alpha | Direwolf | 2.5% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_white_direwolf.png" width="32"/> Direwolf - White | White Direwolf | 5% | No |
+|  Direwolf - White | White Direwolf | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_36.png" width="32"/> Ghoul - Glutton | Ghoul | 1.25% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_skin.png" width="32"/> Ghoul - Skin-Flayer | Skin Ghoul | 2.5% | No |
+|  Ghoul - Skin-Flayer | Skin Ghoul | 2.5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_11.png" width="32"/> Goblin - Grubby-Fingers | Goblin<br>Goblin Leader | 1.25%<br>5% | Yes |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_30.png" width="32"/> Hyena - Scavenger | Hyena | 2.5% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_enraged.png" width="32"/> Hyena - Enraged | Enraged Hyena | 5% | No |
+|  Hyena - Enraged | Enraged Hyena | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_14.png" width="32"/> Orc - Unga-Bunga | Orc Behemoth<br>Orc Elite<br>Orc Berserker<br>Orc Warrior<br>Orc Warrior Low<br>Orc Young | 2.5%<br>1.25%<br>1.25%<br>1.25%<br>1.25%<br>1.25% | Yes |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_17.png" width="32"/> Orc - Warlord | Orc Warlord | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_33.png" width="32"/> Schrat - Barkskin | Schrat | 5% | No |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_greenwood.png" width="32"/> Schrat - Greenwood | Greenwood Schrat | 5% | No |
+|  Schrat - Greenwood | Greenwood Schrat | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_29.png" width="32"/> Snake - Ssssss | Serpent | 2.5% | Yes |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_31.png" width="32"/> Spider - Weaver | Spider | 1.25% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_redback.png" width="32"/> Spider - Redback | Redback Spider | 2.5% | No |
+|  Spider - Redback | Redback Spider | 2.5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_32.png" width="32"/> Unhold - Giant | Unhold | 2.5% | Yes |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_rock.png" width="32"/> Unhold - Mountain | Rock Unhold | 5% | No |
+|  Unhold - Mountain | Rock Unhold | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_20.png" width="32"/> Vampyre - Bloodletter | Vampire | 2.5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_20.png" width="32"/> Vampyre - Lord | Vampire Lord | 5% | No |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/items/consumables/potion_27.png" width="32"/> Lindwurm - Acidity | Lindwurm | 5% | No |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/consumables/ssu_potion_stoll.png" width="32"/> Lindwurm - Stoll | Stollwurm | 5% | No |
+|  Lindwurm - Stoll | Stollwurm | 5% | No |
 
 
 ---

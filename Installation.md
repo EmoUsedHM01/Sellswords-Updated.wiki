@@ -6,7 +6,7 @@ Drop the mod's zip inside your data folder (usually something like `*/Steam/stea
 
 SSU 9.0.24 needs:
 
-- [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases) 20.0.8 or newer. Download both the mod and the assets files, as per the [Legends Installation Instructions](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide)
+- [Legends](https://github.com/Battle-Brothers-Legends/Legends-public/releases) 20.0.9 or newer. Download both the mod and the assets files, as per the [Legends Installation Instructions](https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide)
 - MSU 1.9.0 or newer
 - Modern Hooks 0.5.4 or newer (different from "mod hooks")
 
