@@ -181,7 +181,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Brawny, Crippling Strikes, Coup De Grace, Battle Forged, Ironside, Rotation, Recover, Fearsome, Relentless, Hold Out, Assured Conquest
 
-**Legendary:** Fast Adaption, Terrifying Visage, Skilled Blocker, Honoured Heritage
+**Legendary:** Fast Adaption, Terrifying Visage, Honoured Heritage
 
 ### Baron (Baron02)
 
@@ -191,7 +191,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Brawny, Crippling Strikes, Coup De Grace, Battle Forged, Ironside, Rotation, Recover, Fearsome, Relentless, Hold Out, Assured Conquest
 
-**Legendary:** Fast Adaption, Terrifying Visage, Skilled Blocker, Honoured Heritage
+**Legendary:** Fast Adaption, Terrifying Visage, Honoured Heritage
 
 ### Billman Guest
 
@@ -295,7 +295,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Anticipation, Fast Adaption, Nimble, Flux, Ambidextrous, Net Mastery, Quick Hands, Crippling Strikes, Coup De Grace, Dodge, Berserk, Overwhelm, Pathfinder, Footwork, Recover, Relentless, Perfect Fit, Second Wind, Fearsome, Lone Wolf, Onslaught, Ironside, Adrenaline, Freedom of Movement, Assured Conquest, Alert, Last Stand
 
-**Legendary:** Discipline, Nine Lives, Escape Artist, Battleheart, Master Blocker, Skilled Blocker, Block Training
+**Legendary:** Discipline, Nine Lives, Escape Artist, Battleheart
 
 ### Hashshashin Low
 
@@ -311,7 +311,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 160 | 9 | 95 | 165 | 110 | 90 | 50 | 30 | 20 | 0 / 0 | 600 |
 
-**Perks:** Brawny, Heavy Armor Mastery, Fast Adaption, Crippling Strikes, Coup De Grace, Devastating Strikes, Battle Forged, Killing Frenzy, Berserk, Hold Out, Reach Advantage, Recover, Flux, Second Wind, Master Blocker, Skilled Blocker, Block Training, True Believer, Honoured Heritage, Overwhelm
+**Perks:** Brawny, Heavy Armor Mastery, Fast Adaption, Crippling Strikes, Coup De Grace, Devastating Strikes, Battle Forged, Killing Frenzy, Berserk, Hold Out, Reach Advantage, Recover, Flux, Second Wind, True Believer, Honoured Heritage, Overwhelm
 
 **Legendary:** Ravager, Feint, Ironside, Bloody Harvest, Lone Wolf
 
@@ -351,7 +351,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 145 | 9 | 95 | 145 | 120 | 95 | 60 | 25 | 15 | 20 / 20 | 600 |
 
-**Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, Master Blocker, Skilled Blocker, Block Training, True Believer, Flurry of Blows, Honoured Heritage, Total Cover
+**Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, True Believer, Flurry of Blows, Honoured Heritage, Total Cover
 
 **Legendary:** Feint, Last Stand, Lone Wolf
 
@@ -361,7 +361,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 145 | 9 | 95 | 145 | 120 | 95 | 60 | 25 | 15 | 20 / 20 | 600 |
 
-**Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Feint, Last Stand, Lone Wolf, Master Blocker, Skilled Blocker, Block Training, True Believer, Flurry of Blows, Total Cover
+**Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Feint, Last Stand, Lone Wolf, True Believer, Flurry of Blows, Total Cover
 
 ### Knightcommander
 
@@ -369,7 +369,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 | 9 | 120 | 150 | 120 | 100 | 60 | 30 | 20 | 40 / 40 | 1000 |
 
-**Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, Master Blocker, Skilled Blocker, Block Training, True Believer, Flurry of Blows, Honoured Heritage, Total Cover
+**Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, True Believer, Flurry of Blows, Honoured Heritage, Total Cover
 
 **Legendary:** Feint, Last Stand, Lone Wolf
 
@@ -379,7 +379,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | 9 | 90 | 145 | 150 | 95 | 60 | 35 | 15 | 20 / 85 | 800 |
 
-**Perks:** Brawny, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Shield Expert, Heavy Armor Mastery, Ironside, Duelist, Second Wind, Smackdown, Block Training, Backstabber, Escape Artist, Relentless, Muscularity, Colossus
+**Perks:** Brawny, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Shield Expert, Heavy Armor Mastery, Ironside, Duelist, Second Wind, Smackdown, Backstabber, Escape Artist, Relentless, Muscularity, Colossus
 
 **Legendary:** Last Stand, Lone Wolf
 

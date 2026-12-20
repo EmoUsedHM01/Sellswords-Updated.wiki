@@ -82,9 +82,11 @@ You have learned to block blows with your weapon.
 
 - On a success, you receive only **40%** of the attack's damage. Otherwise gain between **0-20%** damage reduction based on the result.
 
+- Skilled and master blockers receive only **35%** and **30%** on a success, and up to **30%** and **40%** damage reduction otherwise.
+
 **Found in:** Sellsword background; Veteran tree, tier 5
 
-**Used by enemies:** Hashshashin High, Hedge Knight, Knight, Knight Guest, Knightcommander, Lindwurm Slayer, Mercenary, Sellsword, Sellsword Polearm, Sellsword Tank, Sellswordveteran, Sellswordveteran Polearm, Sellswordveteran Tank
+**Used by enemies:** Mercenary, Sellsword, Sellsword Polearm, Sellsword Tank, Sellswordveteran, Sellswordveteran Polearm, Sellswordveteran Tank
 
 ### Bruiser
 
@@ -340,20 +342,6 @@ The ability to move swiftly can seem almost like a dance if done by a true maste
 
 **Found in:** Light Armor tree, tier 4; tier 4 of any tree with Nimble
 
-### Master Blocker
-
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="48"/>
-
-You have mastered blocking blows with your weapon.
-
-**Passive:**
-
-- Whenever you are attacked by an adjacent opponent, they roll the attack a second time against your Melee Skill.
-
-- On a success, you receive only **30%** of the attack's damage. Otherwise gain between **0-40%** damage reduction based on the result.
-
-**Only used by enemies:** Hashshashin High, Hedge Knight, Knight, Knight Guest, Knightcommander
-
 ### Medium Armor Mastery
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_armor_mastery_medium.png" width="48"/>
@@ -475,20 +463,6 @@ Learn to take advantage of your weapon's momentum!
 - If your first attack connects and doesn't cost any AP, then the follow-up attack will gain an additional **+10%** hitchance instead.
 
 **Only used by enemies:** Honoraryknight, Nomad Scavenger, Squire, Squire Guest
-
-### Skilled Blocker
-
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="48"/>
-
-You have become skilled in blocking blows with your weapon.
-
-**Passive:**
-
-- Whenever you are attacked by an adjacent opponent, they roll the attack a second time against your Melee Skill.
-
-- On a success, you receive only **35%** of the attack's damage. Otherwise gain between **0-30%** damage reduction based on the result.
-
-**Only used by enemies:** Baron, Hashshashin High, Hedge Knight, Knight, Knight Guest, Knightcommander
 
 ### Skullsplitter
 
