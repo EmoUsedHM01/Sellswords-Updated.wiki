@@ -293,7 +293,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 | 9 | 140 | 135 | 135 | 90 | 65 | 60 | 45 | 40 / 40 | 900 |
 
-**Perks:** Anticipation, Fast Adaption, Nimble, Flux, Ambidextrous, Net Mastery, Quick Hands, Crippling Strikes, Coup De Grace, Dodge, Berserk, Overwhelm, Pathfinder, Footwork, Recover, Relentless, Perfect Fit, Second Wind, Fearsome, Lone Wolf, Onslaught, Ironside, Adrenaline, Freedom of Movement, Assured Conquest, Alert, Last Stand
+**Perks:** Anticipation, Fast Adaption, Nimble, Flux, Ambidextrous, Net Mastery, Quick Hands, Crippling Strikes, Coup De Grace, Dodge, Berserk, Overwhelm, Pathfinder, Footwork, Recover, Relentless, Perfect Fit, Second Wind, Fearsome, Lone Wolf, Onslaught, Ironside, Special Fatigue, Adrenaline, Freedom of Movement, Assured Conquest, Alert, Last Stand
 
 **Legendary:** Discipline, Nine Lives, Escape Artist, Battleheart
 
@@ -465,7 +465,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 90 | 9 | 70 | 130 | 115 | 75 | 50 | 15 | 10 | 10 / 10 | 350 |
 
-**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Return Favor, Ironside, Clarity, Assured Conquest, Fortified Mind, Mind Over Body, True Believer
+**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Return Favor, Ironside, Clarity, Assured Conquest, Fortified Mind, Mind Over Body, True Believer, Special Fatigue
 
 ### Peasantblacksmith
 
