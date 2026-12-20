@@ -1047,4 +1047,4 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.25), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.0), edit buildscript/wiki instead of the wiki.*

@@ -72,7 +72,7 @@ Harmonize your movements and attacks to create a deadly performance that leaves 
 
 ### Block Training
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_blocknormal.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="48"/>
 
 You have learned to block blows with your weapon.
 
@@ -118,7 +118,7 @@ Without anything weighing you down, you can jump around the battlefield unimpair
 
 ### Cycled Breathing
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_stamina.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_fatigue.png" width="48"/>
 
 Master your breath to transform fatigue into adrenaline.
 
@@ -150,7 +150,7 @@ This character's senses are heightened when faced with mortal danger.
 
 ### Evasive Maneuvers
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_rangeddefense.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangeddefense.png" width="48"/>
 
 Increased reaction speed helps you avoid being inflicted by negative effects.
 
@@ -292,7 +292,7 @@ Your optimism has its benefits.
 
 ### In Delay, There Lies No Plenty
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_initiative.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_initiative.png" width="48"/>
 
 Harness the power of quick reflexes.
 
@@ -342,7 +342,7 @@ The ability to move swiftly can seem almost like a dance if done by a true maste
 
 ### Master Blocker
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_blocknormal.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="48"/>
 
 You have mastered blocking blows with your weapon.
 
@@ -370,7 +370,7 @@ Straps and belts, the crux of any armor. Knowing how to stay flexible while boun
 
 ### Once More Into the Breach
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_bravery.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_resolve.png" width="48"/>
 
 Summon unwavering courage in the face of adversity, enhancing your combat prowess as your morale wavers or breaks.
 
@@ -478,7 +478,7 @@ Learn to take advantage of your weapon's momentum!
 
 ### Skilled Blocker
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_blocknormal.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="48"/>
 
 You have become skilled in blocking blows with your weapon.
 
@@ -556,7 +556,7 @@ Hold your breath, pick your mark and let the others rush in first.
 
 ### The Ace of Aces
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_rangedskill.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangedskill.png" width="48"/>
 
 Boom, headshot.
 
@@ -610,7 +610,7 @@ Learn to master the chaos of battle.
 
 ### Too Stubborn to Die
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_hitpoints.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_hitpoints.png" width="48"/>
 
 Embrace your indomitable spirit.
 
@@ -654,7 +654,7 @@ This character is quick to understand the fighting style of their opponents, get
 
 ### Unpredictible Attacker
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_meleeskill.png" width="48"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_meleeskill.png" width="48"/>
 
 Confound your foes with deceptive strikes.
 
@@ -1659,4 +1659,4 @@ Practice in physical movement with a partner has given the ability to take the l
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.25), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.0), edit buildscript/wiki instead of the wiki.*

@@ -118,7 +118,7 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | 2 | - |
 | 3 | - |
 | 4 | - |
-| 5 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_blocknormal.png" width="24"/> Block Training |
+| 5 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="24"/> Block Training |
 | 6 | - |
 | 7 | - |
 
@@ -141,14 +141,14 @@ Special perks are not part of a normal perk tree. A new recruit has a small chan
 | Perk | Tier | Chance | |
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_bruiser.png" width="24"/> Bruiser | 2 | 30% | *Experience in street fighting made him very skilled in grappling.* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_stamina.png" width="24"/> Cycled Breathing | 7 | 1% | *A Waking Chant* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_rangeddefense.png" width="24"/> Evasive Maneuvers | 7 | 1% | *Wrong Door* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_initiative.png" width="24"/> In Delay, There Lies No Plenty | 7 | 1% | *In Delay There Lies No Plenty* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_bravery.png" width="24"/> Once More Into the Breach | 7 | 1% | *Once More Unto the Breach* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_rangedskill.png" width="24"/> The Ace of Aces | 7 | 1% | *Ace of Aces* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_hitpoints.png" width="24"/> Too Stubborn to Die | 7 | 1% | *Too Stubborn to Die* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_meleeskill.png" width="24"/> Unpredictible Attacker | 7 | 1% | *Strive for Perfection* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_fatigue.png" width="24"/> Cycled Breathing | 7 | 1% | *A Waking Chant* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangeddefense.png" width="24"/> Evasive Maneuvers | 7 | 1% | *Wrong Door* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_initiative.png" width="24"/> In Delay, There Lies No Plenty | 7 | 1% | *In Delay There Lies No Plenty* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_resolve.png" width="24"/> Once More Into the Breach | 7 | 1% | *Once More Unto the Breach* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangedskill.png" width="24"/> The Ace of Aces | 7 | 1% | *Ace of Aces* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_hitpoints.png" width="24"/> Too Stubborn to Die | 7 | 1% | *Too Stubborn to Die* |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_meleeskill.png" width="24"/> Unpredictible Attacker | 7 | 1% | *Strive for Perfection* |
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.0.25), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.0), edit buildscript/wiki instead of the wiki.*
