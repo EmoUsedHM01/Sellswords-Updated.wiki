@@ -321,7 +321,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 120 | 9 | 80 | 130 | 125 | 90 | 60 | 30 | 20 | 30 / 30 | 600 |
 
-**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Perfect Fit, True Believer, Flux, Fob, Balance, Special Resolve, Lithe, Signaturemove, Totalcover, Colossus, Last Stand, In the Zone
+**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Perfect Fit, True Believer, Flux, Fob, Balance, Special Resolve, Lithe, Signaturemove, Special Meleedefense, Colossus, Last Stand, In the Zone
 
 **Legendary:** Feint, Shield Mastery, Shield Bash, Assured Conquest, Discipline, Anchor
 
@@ -343,7 +343,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Battle Forged, Brawny, Fast Adaption, Rotation, Recover, Shield Expert, Ironside
 
-**Legendary:** Steel Brow, Smashing Shields, Back to Basics, Assured Conquest, Colossus, Discipline, Anchor, Return Favor, Clarity, Totalcover, Hold Out, True Believer
+**Legendary:** Steel Brow, Smashing Shields, Back to Basics, Assured Conquest, Colossus, Discipline, Anchor, Return Favor, Clarity, Special Meleedefense, Hold Out, True Believer
 
 ### Knight
 
@@ -351,7 +351,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 145 | 9 | 95 | 145 | 120 | 95 | 60 | 25 | 15 | 20 / 20 | 600 |
 
-**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, True Believer, Fob, Special Resolve, Totalcover
+**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, True Believer, Fob, Special Resolve, Special Meleedefense
 
 **Legendary:** Feint, Last Stand, Lone Wolf
 
@@ -361,7 +361,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 145 | 9 | 95 | 145 | 120 | 95 | 60 | 25 | 15 | 20 / 20 | 600 |
 
-**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Feint, Last Stand, Lone Wolf, True Believer, Fob, Totalcover
+**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Feint, Last Stand, Lone Wolf, True Believer, Fob, Special Meleedefense
 
 ### Knightcommander
 
@@ -369,7 +369,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 | 9 | 120 | 150 | 120 | 100 | 60 | 30 | 20 | 40 / 40 | 1000 |
 
-**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, True Believer, Fob, Special Resolve, Totalcover
+**Perks:** Shield Expert, Armor Mastery Heavy, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Hold Out, True Believer, Fob, Special Resolve, Special Meleedefense
 
 **Legendary:** Feint, Last Stand, Lone Wolf
 
@@ -539,7 +539,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 120 | 9 | 120 | 140 | 130 | 85 | 60 | 25 | 25 | 0 / 0 | 900 |
 
-**Perks:** Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Captain, Anticipation, Fearsome, Assured Conquest, Clarity, Ironside, Shield Expert, Fob, Totalcover, Battle Forged, Lithe
+**Perks:** Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Captain, Anticipation, Fearsome, Assured Conquest, Clarity, Ironside, Shield Expert, Fob, Special Meleedefense, Battle Forged, Lithe
 
 **Legendary:** Relentless, Steel Brow, Hold Out, Colossus, Backstabber, Fortified Mind, Mind Over Body, True Believer, Nine Lives
 
@@ -579,7 +579,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 120 | 9 | 85 | 140 | 110 | 75 | 55 | 30 | 20 | 0 / 0 | 600 |
 
-**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Assured Conquest, Onslaught, Steadfast, Lone Wolf, Anticipation, Colossus, Stalwart, Last Stand, Nine Lives, Second Wind, Block Training, Discipline, Anchor, Quick Hands, Bullseye, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battleheart, Guardian, Totalcover, Freedom of Movement, Relentless
+**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Assured Conquest, Onslaught, Steadfast, Lone Wolf, Anticipation, Colossus, Stalwart, Last Stand, Nine Lives, Second Wind, Block Training, Discipline, Anchor, Quick Hands, Bullseye, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battleheart, Guardian, Special Meleedefense, Freedom of Movement, Relentless
 
 **Legendary:** Hold Out, Steel Brow, Backstabber
 
@@ -619,7 +619,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 135 | 9 | 100 | 145 | 125 | 75 | 60 | 40 | 30 | 0 / 0 | 750 |
 
-**Perks:** Crippling Strikes, Coup De Grace, Fearsome, Alert, Onslaught, Stalwart, Steadfast, Lone Wolf, Anticipation, Head Hunter, Nine Lives, Block Training, Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battle Forged, Battleheart, Guardian, Totalcover, Freedom of Movement, Hold Out, Steel Brow, Bullseye, Relentless, Lithe, Nimble
+**Perks:** Crippling Strikes, Coup De Grace, Fearsome, Alert, Onslaught, Stalwart, Steadfast, Lone Wolf, Anticipation, Head Hunter, Nine Lives, Block Training, Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battle Forged, Battleheart, Guardian, Special Meleedefense, Freedom of Movement, Hold Out, Steel Brow, Bullseye, Relentless, Lithe, Nimble
 
 **Legendary:** Last Stand, Second Wind, Colossus, Backstabber
 

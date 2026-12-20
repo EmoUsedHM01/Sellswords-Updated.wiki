@@ -135,6 +135,7 @@ Special perks are not part of a normal perk tree. A new recruit has a small chan
 | Once More Into the Breach | 7 | 1% | *Once More Unto the Breach* |
 | The Ace of Aces | 7 | 1% | *Ace of Aces* |
 | Too Stubborn to Die | 7 | 1% | *Too Stubborn to Die* |
+| Total Cover | 7 | 1% | *Total Cover* |
 | Unpredictible Attacker | 7 | 1% | *Strive for Perfection* |
 
 
