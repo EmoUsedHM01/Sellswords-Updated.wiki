@@ -110,6 +110,18 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | 6 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_necro_skeleton_reconstruction.png" width="24"/> Boneforge Mastery |
 | 7 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_30.png" width="24"/> Indomitable |
 
+## Special Perks
+
+| Tier | Perks |
+| --- | --- |
+| 1 | - |
+| 2 | - |
+| 3 | - |
+| 4 | - |
+| 5 | - |
+| 6 | - |
+| 7 | - |
+
 ## Wiederganger
 
 | Tier | Perks |
@@ -121,22 +133,6 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | 5 | - |
 | 6 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_violent_decomposition.png" width="24"/> Infectious Bite |
 | 7 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_necro_zombie_fallen_hero.png" width="24"/> Fallen Hero |
-
-## Special perks
-
-Special perks are not part of a normal perk tree. A new recruit has a small chance to roll one, most of them only for recruits with the matching talent or background, and it is added to a special tree of their own.
-
-| Perk | Tier | Chance | |
-| --- | --- | --- | --- |
-| Bruiser | 2 | 30% | *Experience in street fighting made him very skilled in grappling.* |
-| Cycled Breathing | 7 | 1% | *A Waking Chant* |
-| Evasive Maneuvers | 7 | 1% | *Wrong Door* |
-| In Delay, There Lies No Plenty | 7 | 1% | *In Delay There Lies No Plenty* |
-| Once More Into the Breach | 7 | 1% | *Once More Unto the Breach* |
-| The Ace of Aces | 7 | 1% | *Ace of Aces* |
-| Too Stubborn to Die | 7 | 1% | *Too Stubborn to Die* |
-| Total Cover | 7 | 1% | *Total Cover* |
-| Unpredictible Attacker | 7 | 1% | *Strive for Perfection* |
 
 
 ---
