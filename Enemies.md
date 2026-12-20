@@ -9,27 +9,39 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 ## Humans
 
-### Arbalester (Arbalester Guest)
+### Abjectfighter
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 50 | 9 | 35 | 95 | 95 | 50 | 45 | 5 | 5 | 0 / 0 | 125 |
+
+**Perks:** Assured Conquest, Nimble, Pathfinder
+
+**Legendary:** Relentless
+
+### Abjectgladiator (Abjectgladiator)
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 90 | 9 | 45 | 125 | 125 | 58 | 65 | 20 | 10 | 0 / 0 | 250 |
+
+**Perks:** Quick Hands, Dodge, Overwhelm, Nimble, Ironside, Footwork, Recover, Assured Conquest, Pathfinder, Steel Brow
+
+**Legendary:** Relentless
+
+### Abjectgladiator (Abjectgladiator02)
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 90 | 9 | 45 | 125 | 125 | 58 | 65 | 20 | 10 | 0 / 0 | 250 |
+
+**Perks:** Quick Hands, Dodge, Overwhelm, Nimble, Ironside, Footwork, Recover, Assured Conquest, Pathfinder, Steel Brow, Bruiser
+
+**Legendary:** Relentless
+
+### Arbalester Guest
 
 **Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest, Nimble, Berserk, Clarity, Back to Basics, Ballistics, Point Blank, Crippling Strikes
-
-### Arbalester (Bandit Arbalester)
-
-**Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest
-
-**Legendary:** Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
-
-### Arbalester (Barbarian Arbalester)
-
-**Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest, Pathfinder
-
-**Legendary:** Onslaught, Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
-
-### Arbalester (Nomad Arbalester)
-
-**Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest, Pathfinder
-
-**Legendary:** Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
 
 ### Arquebusier
 
@@ -39,27 +51,55 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Take Aim, Firearm Mastery, Bullseye, Rotation, Recover, Ballistics
 
-### Barbarian Berserker
+### Bandit Arbalester
 
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 110 | 9 | 100 | 150 | 115 | 60 | 0 | 0 | 0 | 0 / 0 | 350 |
+**Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest
 
-**Perks:** Adrenaline, Anticipation, Nimble, Berserk, Crippling Strikes, Coup De Grace, Hold Out, Recover, Onslaught, Pathfinder, Overwhelm, Backstabber, Unarmed Mastery, Colossus, Muscularity, Alert, Ironside
+**Legendary:** Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
 
-**Legendary:** Killing Frenzy, Battle Rhapsody
+### Bandit Billman
 
-### Barbarian Blacksmith
+**Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest
 
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 130 | 9 | 85 | 145 | 115 | 65 | 60 | 15 | 10 | 30 / 30 | 300 |
+**Legendary:** Back to Basics, Clarity, Smackdown, Anticipation
 
-**Perks:** Adrenaline, Hold Out, Recover, Brawny, Pathfinder, Battle Forged, Relentless, Duelist, Muscularity
+### Bandit Footman
 
-**Legendary:** Overwhelm, Balance, Onslaught, Backstabber, Unarmed Mastery
+**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest
 
-### Barbarian Chosen (Barbarian Championhigh)
+**Legendary:** Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
+
+### Bandit Sergeant
+
+**Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops
+
+**Legendary:** Battle Forged
+
+### Bandit Zweihander
+
+**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Spec Sword, Assured Conquest, Ironside
+
+**Legendary:** Colossus, Relentless, Battle Flow
+
+### Banditleaderwolf
+
+**Perks:** Captain, Shield Expert, Brawny, Coup De Grace, Smackdown, Quick Hands, Nine Lives, Rotation, Recover, Battle Forged, Point Blank, Assured Conquest, Shields Up!, Rally the Troops, Hold the Line, Push Forward
+
+**Legendary:** Relentless, Dodge, Backstabber, Ironside, Duelist, Clarity
+
+### Barbarian Arbalester
+
+**Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest, Pathfinder
+
+**Legendary:** Onslaught, Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
+
+### Barbarian Billman
+
+**Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest, Pathfinder, Adrenaline
+
+**Legendary:** Onslaught, Overwhelm, Back to Basics, Clarity, Smackdown, Anticipation
+
+### Barbarian Championhigh
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -69,25 +109,11 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Overwhelm, Relentless, Alert, Unarmed Mastery, Second Wind, Battle Flow, Terrifying Visage
 
-### Barbarian Chosen (Immortal)
+### Barbarian Footman
 
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 175 | 9 | 95 | 145 | 120 | 80 | 75 | 20 | 15 | 20 / 20 | 600 |
+**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest, Pathfinder, Adrenaline
 
-**Perks:** Ironside, Adrenaline, Anticipation, Battle Forged, Berserk, Crippling Strikes, Coup De Grace, Hold Out, Recover, Brawny, Onslaught, Pathfinder, Assured Conquest, Bruiser, Last Stand
-
-**Legendary:** Balance, Overwhelm, Relentless, Backstabber, Unarmed Mastery, Second Wind, Battle Flow
-
-### Barbarian Hunter
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 100 | 9 | 90 | 130 | 110 | 65 | 65 | 15 | 15 | 0 / 0 | 300 |
-
-**Perks:** Adrenaline, Anticipation, Recover, Bullseye, Pathfinder, Onslaught
-
-**Legendary:** Overwhelm, Relentless, Alert, Balance
+**Legendary:** Onslaught, Overwhelm, Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
 
 ### Barbarian King
 
@@ -95,7 +121,23 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Bruiser, Overwhelm, Relentless, Onslaught, Second Wind, Fearsome
 
-### Barbarian Rager
+### Barbarian Sergeant
+
+**Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops, Pathfinder, Adrenaline
+
+**Legendary:** Onslaught, Overwhelm, Battle Forged
+
+### Barbarian Zerker High
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 110 | 9 | 100 | 150 | 115 | 60 | 0 | 0 | 0 | 0 / 0 | 350 |
+
+**Perks:** Adrenaline, Anticipation, Nimble, Berserk, Crippling Strikes, Coup De Grace, Hold Out, Recover, Onslaught, Pathfinder, Overwhelm, Backstabber, Unarmed Mastery, Colossus, Muscularity, Alert, Ironside
+
+**Legendary:** Killing Frenzy, Battle Rhapsody
+
+### Barbarian Zerker Low
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -104,6 +146,32 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 **Perks:** Ironside, Adrenaline, Anticipation, Nimble, Berserk, Crippling Strikes, Coup De Grace, Hold Out, Recover, Onslaught, Pathfinder, Backstabber, Unarmed Mastery, Colossus, Muscularity, Flux, Alert
 
 **Legendary:** Lone Wolf, Fearsome, Killing Frenzy, Battle Rhapsody, Overwhelm, Relentless
+
+### Barbarian Zweihander
+
+**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Assured Conquest, Ironside, Pathfinder, Adrenaline
+
+**Legendary:** Onslaught, Overwhelm, Colossus, Relentless, Battle Flow
+
+### Barbblacksmith
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 130 | 9 | 85 | 145 | 115 | 65 | 60 | 15 | 10 | 30 / 30 | 300 |
+
+**Perks:** Adrenaline, Hold Out, Recover, Brawny, Pathfinder, Battle Forged, Relentless, Duelist, Muscularity
+
+**Legendary:** Overwhelm, Balance, Onslaught, Backstabber, Unarmed Mastery
+
+### Barbhunter
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 100 | 9 | 90 | 130 | 110 | 65 | 65 | 15 | 15 | 0 / 0 | 300 |
+
+**Perks:** Adrenaline, Anticipation, Recover, Bullseye, Pathfinder, Onslaught
+
+**Legendary:** Overwhelm, Relentless, Alert, Balance
 
 ### Baron (Baron)
 
@@ -125,47 +193,9 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Fast Adaption, Terrifying Visage, Skilled Blocker, Honoured Heritage
 
-### Beast Slayer
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 150 | 9 | 90 | 145 | 120 | 85 | 60 | 25 | 15 | 0 / 95 | 500 |
-
-**Perks:** Brawny, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Recover, Second Wind, Smackdown, Adrenaline, Backstabber, Unarmed Mastery, Relentless, Muscularity, Colossus
-
-**Legendary:** Last Stand, Lone Wolf
-
-### Billman (Bandit Billman)
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest
-
-**Legendary:** Back to Basics, Clarity, Smackdown, Anticipation
-
-### Billman (Barbarian Billman)
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest, Pathfinder, Adrenaline
-
-**Legendary:** Onslaught, Overwhelm, Back to Basics, Clarity, Smackdown, Anticipation
-
-### Billman (Billman Guest)
+### Billman Guest
 
 **Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Back to Basics, Assured Conquest, Clarity, Smackdown, Anticipation
-
-### Billman (Nomad Billman)
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest, Pathfinder
-
-**Legendary:** Back to Basics, Clarity, Smackdown, Anticipation
-
-### Blacksmith
-
-**Perks:** Spec Hammer, Smackdown, Muscularity, Nimble, Colossus, Freedom of Movement, Vengeance
-
-### Butcher
-
-**Perks:** Bloodbath, Lacerate, Spec Cleaver, Muscularity, Nimble, Freedom of Movement, Colossus, Vengeance
-
-**Legendary:** Slaughterer
 
 ### Conscript
 
@@ -177,7 +207,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Onslaught, Ballistics, Anticipation
 
-### Desperado (Desperado)
+### Desperado
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -187,7 +217,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Colossus, Crippling Strikes, Bruiser
 
-### Desperado (Desperado High)
+### Desperado High
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +227,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Iron-hide, Crippling Strikes, Coup De Grace, Bruiser, Ravager
 
-### Desperado (Desperado Low)
+### Desperado Low
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -207,7 +237,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Crippling Strikes
 
-### Desperado (Desperado Weak)
+### Desperado Weak
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,63 +247,17 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Crippling Strikes
 
-### Disguised Bandit Leader
-
-**Perks:** Captain, Shield Expert, Brawny, Coup De Grace, Smackdown, Quick Hands, Nine Lives, Rotation, Recover, Battle Forged, Point Blank, Assured Conquest, Shields Up!, Rally the Troops, Hold the Line, Push Forward
-
-**Legendary:** Relentless, Dodge, Backstabber, Ironside, Duelist, Clarity
-
-### Footman (Bandit Footman)
-
-**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest
-
-**Legendary:** Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
-
-### Footman (Barbarian Footman)
-
-**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest, Pathfinder, Adrenaline
-
-**Legendary:** Onslaught, Overwhelm, Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
-
-### Footman (Footman Guest)
+### Footman Guest
 
 **Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest, Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
-
-### Footman (Nomad Footman)
-
-**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest, Pathfinder
-
-**Legendary:** Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
 
 ### Frostbound Madman
 
 **Perks:** Berserk, Duelist, Colossus, Muscularity
 
-**Drops:** **Winter's Touch, the Ijirok's Remembrance**
+**Drops:** Legendary Axe
 
-### Greataxe
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Assured Conquest, Ironside, Pathfinder, Adrenaline
-
-**Legendary:** Onslaught, Overwhelm, Colossus, Relentless, Battle Flow
-
-### Greatsword (Bandit Zweihander)
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Spec Sword, Assured Conquest, Ironside
-
-**Legendary:** Colossus, Relentless, Battle Flow
-
-### Greatsword (Zweihander Guest)
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Spec Sword, Assured Conquest, Ironside, Colossus, Feint, Relentless, Battle Flow, Balance, Lithe, Steadfast
-
-### Grenadier
-
-**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Assured Conquest, Ironside, Pathfinder
-
-**Legendary:** Colossus, Relentless, Battle Flow
-
-### Guardsman (Guardsman)
+### Guardsman
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -283,7 +267,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Colossus, Alert, Overwhelm, Ironside
 
-### Guardsman (Guardsman Pol)
+### Guardsman Pol
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -293,7 +277,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Colossus, Alert, Overwhelm
 
-### Hashshashin (Hashshashin)
+### Hashshashin
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +287,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Escape Artist, Discipline
 
-### Hashshashin (Hashshashin High)
+### Hashshashin High
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,7 +297,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Discipline, Nine Lives, Escape Artist, Battleheart, Master Blocker, Skilled Blocker, Block Training
 
-### Hashshashin (Hashshashin Low)
+### Hashshashin Low
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -331,7 +315,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Ravager, Feint, Ironside, Bloody Harvest, Lone Wolf
 
-### Honorary Knight
+### Honoraryknight
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -340,6 +324,16 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 **Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Perfect Fit, True Believer, Flux, Flurry of Blows, Balance, Honoured Heritage, Lithe, Signature Move, Total Cover, Colossus, Last Stand, In the Zone
 
 **Legendary:** Feint, Shield Mastery, Shield Bash, Assured Conquest, Discipline, Anchor
+
+### Immortal
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 175 | 9 | 95 | 145 | 120 | 80 | 75 | 20 | 15 | 20 / 20 | 600 |
+
+**Perks:** Ironside, Adrenaline, Anticipation, Battle Forged, Berserk, Crippling Strikes, Coup De Grace, Hold Out, Recover, Brawny, Onslaught, Pathfinder, Assured Conquest, Bruiser, Last Stand
+
+**Legendary:** Balance, Overwhelm, Relentless, Backstabber, Unarmed Mastery, Second Wind, Battle Flow
 
 ### Infantry
 
@@ -351,7 +345,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Steel Brow, Smashing Shields, Back to Basics, Assured Conquest, Colossus, Discipline, Anchor, Return Favor, Clarity, Total Cover, Hold Out, True Believer
 
-### Knight (Knight)
+### Knight
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -361,7 +355,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Feint, Last Stand, Lone Wolf
 
-### Knight (Knight Guest)
+### Knight Guest
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -369,7 +363,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Shield Expert, Heavy Armor Mastery, Brawny, Captain, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Rotation, Recover, Duelist, Second Wind, Smackdown, Shield Mastery, Shield Bash, Return Favor, Feint, Last Stand, Lone Wolf, Master Blocker, Skilled Blocker, Block Training, True Believer, Flurry of Blows, Total Cover
 
-### Knight Commander
+### Knightcommander
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -405,19 +399,23 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Overwhelm, Rebound, Footwork, Berserk, Bullseye, Balance, Perfect Fit, Second Wind
 
-### Minstrel
+### Nomad Arbalester
 
-**Perks:** Manipulative, Meistersänger, Minnesänger, Muscularity, Nimble, Freedom of Movement, Vengeance
+**Perks:** Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest, Pathfinder
 
-**Legendary:** Anticipation, Dodge, Relentless
+**Legendary:** Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
 
-### Mulathamin
+### Nomad Billman
 
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | 9 | 90 | 130 | 105 | 70 | 50 | 10 | 10 | 0 / 0 | 400 |
+**Perks:** Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest, Pathfinder
 
-**Perks:** Fast Adaption, Crippling Strikes, Berserk, Pathfinder, Brawny, Recover, Relentless, Steel Brow, Ironside, Assured Conquest, Discipline, Anchor, Smackdown
+**Legendary:** Back to Basics, Clarity, Smackdown, Anticipation
+
+### Nomad Footman
+
+**Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest, Pathfinder
+
+**Legendary:** Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
 
 ### Nomad Scavenger
 
@@ -428,6 +426,18 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 **Perks:** Brawny, Relentless, Rotation, Recover, Pathfinder, Dodge, Onslaught, Signature Move, Perfect Fit
 
 **Legendary:** Backstabber
+
+### Nomad Sergeant
+
+**Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops, Pathfinder
+
+**Legendary:** Battle Forged
+
+### Nomad Zweihander
+
+**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Assured Conquest, Ironside, Pathfinder
+
+**Legendary:** Colossus, Relentless, Battle Flow
 
 ### Oathbringer
 
@@ -449,7 +459,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Dodge, Backstabber, Ironside
 
-### Paladin
+### Paladin Guest
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,7 +467,23 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Shield Expert, Battle Forged, Brawny, Rotation, Recover, Return Favor, Ironside, Clarity, Assured Conquest, Fortified Mind, Mind Over Body, True Believer
 
-### Retired Soldier (Retiredsoldier)
+### Peasantblacksmith
+
+**Perks:** Spec Hammer, Smackdown, Muscularity, Nimble, Colossus, Freedom of Movement, Vengeance
+
+### Peasantbutcher
+
+**Perks:** Bloodbath, Lacerate, Spec Cleaver, Muscularity, Nimble, Freedom of Movement, Colossus, Vengeance
+
+**Legendary:** Slaughterer
+
+### Peasantminstrel
+
+**Perks:** Manipulative, Meistersänger, Minnesänger, Muscularity, Nimble, Freedom of Movement, Vengeance
+
+**Legendary:** Anticipation, Dodge, Relentless
+
+### Retiredsoldier
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,7 +493,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Battle Forged, Back to Basics, Rotation, Anchor, Ironside, Clarity
 
-### Retired Soldier (Retiredsoldierpol)
+### Retiredsoldierpol
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +503,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Battle Forged, Smackdown, Back to Basics
 
-### Sellsword (Sellsword)
+### Sellsword
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -487,25 +513,15 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Hold Out, Backstabber
 
-### Sellsword (Sellsword Polearm)
+### Sellsword Banner
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | 9 | 75 | 130 | 105 | 90 | 65 | 10 | 20 | 0 / 0 | 600 |
+| 90 | 9 | 100 | 130 | 115 | 75 | 60 | 15 | 15 | 0 / 0 | 600 |
 
-**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Head Hunter, Assured Conquest, Onslaught, Steel Brow, Anticipation, Colossus, Ironside, Last Stand, Nine Lives, Second Wind, Block Training, Trump Card, Bruiser, Ravager, Discipline, Anchor, Battle Rhapsody, Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Berserk, Bullseye, Relentless
+**Perks:** Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Captain, Anticipation, Fearsome, Inspiring Presence, Assured Conquest
 
-**Legendary:** Hold Out, Backstabber
-
-### Sellsword (Sellsword Tank)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 120 | 9 | 85 | 140 | 110 | 75 | 55 | 30 | 20 | 0 / 0 | 600 |
-
-**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Assured Conquest, Onslaught, Steadfast, Lone Wolf, Anticipation, Colossus, Stalwart, Last Stand, Nine Lives, Second Wind, Block Training, Discipline, Anchor, Quick Hands, Bullseye, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battleheart, The Guardian, Total Cover, Freedom of Movement, Relentless
-
-**Legendary:** Hold Out, Steel Brow, Backstabber
+**Legendary:** Relentless, Steel Brow, Hold Out, Colossus, Backstabber, Nine Lives
 
 ### Sellsword Elite
 
@@ -517,6 +533,26 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Battle Rhapsody, Steel Brow, Lithe, Escape Artist, In the Zone, Perfect Fit
 
+### Sellsword Lieutenant
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 120 | 9 | 120 | 140 | 130 | 85 | 60 | 25 | 25 | 0 / 0 | 900 |
+
+**Perks:** Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Captain, Anticipation, Fearsome, Assured Conquest, Clarity, Ironside, Shield Expert, Flurry of Blows, Total Cover, Battle Forged, Lithe
+
+**Legendary:** Relentless, Steel Brow, Hold Out, Colossus, Backstabber, Fortified Mind, Mind Over Body, True Believer, Nine Lives
+
+### Sellsword Polearm
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 80 | 9 | 75 | 130 | 105 | 90 | 65 | 10 | 20 | 0 / 0 | 600 |
+
+**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Head Hunter, Assured Conquest, Onslaught, Steel Brow, Anticipation, Colossus, Ironside, Last Stand, Nine Lives, Second Wind, Block Training, Trump Card, Bruiser, Ravager, Discipline, Anchor, Battle Rhapsody, Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Berserk, Bullseye, Relentless
+
+**Legendary:** Hold Out, Backstabber
+
 ### Sellsword Ranger
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
@@ -527,17 +563,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Head Hunter, Trump Card, Crippling Strikes, Assured Conquest, Onslaught
 
-### Sellsword Sergeant (Sellsword Lieutenant)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 120 | 9 | 120 | 140 | 130 | 85 | 60 | 25 | 25 | 0 / 0 | 900 |
-
-**Perks:** Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Captain, Anticipation, Fearsome, Assured Conquest, Clarity, Ironside, Shield Expert, Flurry of Blows, Total Cover, Battle Forged, Lithe
-
-**Legendary:** Relentless, Steel Brow, Hold Out, Colossus, Backstabber, Fortified Mind, Mind Over Body, True Believer, Nine Lives
-
-### Sellsword Sergeant (Sellsword Sergeant)
+### Sellsword Sergeant
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,17 +573,17 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Relentless, Steel Brow, Hold Out, Colossus, Backstabber, Fortified Mind, Nine Lives
 
-### Sellsword Standard Bearer
+### Sellsword Tank
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 90 | 9 | 100 | 130 | 115 | 75 | 60 | 15 | 15 | 0 / 0 | 600 |
+| 120 | 9 | 85 | 140 | 110 | 75 | 55 | 30 | 20 | 0 / 0 | 600 |
 
-**Perks:** Quick Hands, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Captain, Anticipation, Fearsome, Inspiring Presence, Assured Conquest
+**Perks:** Crippling Strikes, Coup De Grace, Muscularity, Fearsome, Alert, Assured Conquest, Onslaught, Steadfast, Lone Wolf, Anticipation, Colossus, Stalwart, Last Stand, Nine Lives, Second Wind, Block Training, Discipline, Anchor, Quick Hands, Bullseye, Fast Adaption, Overwhelm, Rotation, Recover, Brawny, Footwork, Pathfinder, Shield Expert, Battleheart, The Guardian, Total Cover, Freedom of Movement, Relentless
 
-**Legendary:** Relentless, Steel Brow, Hold Out, Colossus, Backstabber, Nine Lives
+**Legendary:** Hold Out, Steel Brow, Backstabber
 
-### Sellsword Veteran (Sellswordveteran)
+### Sellswordveteran
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +593,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Hold Out, Backstabber, Net Mastery, Assured Conquest
 
-### Sellsword Veteran (Sellswordveteran Polearm)
+### Sellswordveteran Polearm
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,7 +603,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Battle Forged, Hold Out, Backstabber, Assured Conquest, Net Mastery
 
-### Sellsword Veteran (Sellswordveteran Ranger)
+### Sellswordveteran Ranger
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,7 +613,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Assured Conquest, Onslaught, Clarity, Hair Splitter, Lone Wolf, Trump Card
 
-### Sellsword Veteran (Sellswordveteran Tank)
+### Sellswordveteran Tank
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -597,59 +623,11 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Last Stand, Second Wind, Colossus, Backstabber
 
-### Sergeant (Bandit Sergeant)
-
-**Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops
-
-**Legendary:** Battle Forged
-
-### Sergeant (Barbarian Sergeant)
-
-**Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops, Pathfinder, Adrenaline
-
-**Legendary:** Onslaught, Overwhelm, Battle Forged
-
-### Sergeant (Nomad Sergeant)
-
-**Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops, Pathfinder
-
-**Legendary:** Battle Forged
-
-### Sergeant (Sergeant Guest)
+### Sergeant Guest
 
 **Perks:** Brawny, Hold Out, Steel Brow, Nimble, Ironside, Rotation, Recover, Assured Conquest, Clarity, Captain, Rally the Troops, Mind Over Body, Colossus, Battle Forged
 
-### Slave Fighter
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 50 | 9 | 35 | 95 | 95 | 50 | 45 | 5 | 5 | 0 / 0 | 125 |
-
-**Perks:** Assured Conquest, Nimble, Pathfinder
-
-**Legendary:** Relentless
-
-### Slave Gladiator (Abjectgladiator)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 90 | 9 | 45 | 125 | 125 | 58 | 65 | 20 | 10 | 0 / 0 | 250 |
-
-**Perks:** Quick Hands, Dodge, Overwhelm, Nimble, Ironside, Footwork, Recover, Assured Conquest, Pathfinder, Steel Brow
-
-**Legendary:** Relentless
-
-### Slave Gladiator (Abjectgladiator02)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 90 | 9 | 45 | 125 | 125 | 58 | 65 | 20 | 10 | 0 / 0 | 250 |
-
-**Perks:** Quick Hands, Dodge, Overwhelm, Nimble, Ironside, Footwork, Recover, Assured Conquest, Pathfinder, Steel Brow, Bruiser
-
-**Legendary:** Relentless
-
-### Slave Owner
+### Slaveowner
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,6 +636,24 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 **Perks:** Captain, Shield Expert, Brawny, Coup De Grace, Quick Hands, Dodge, Nine Lives, Rotation, Recover, Pathfinder, Fearsome, Backstabber, Killing Frenzy, Nimble
 
 **Legendary:** Relentless
+
+### Slayer
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150 | 9 | 90 | 145 | 120 | 85 | 60 | 25 | 15 | 0 / 95 | 500 |
+
+**Perks:** Brawny, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Berserk, Ironside, Recover, Second Wind, Smackdown, Adrenaline, Backstabber, Unarmed Mastery, Relentless, Muscularity, Colossus
+
+**Legendary:** Last Stand, Lone Wolf
+
+### Solemner
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 80 | 9 | 90 | 130 | 105 | 70 | 50 | 10 | 10 | 0 / 0 | 400 |
+
+**Perks:** Fast Adaption, Crippling Strikes, Berserk, Pathfinder, Brawny, Recover, Relentless, Steel Brow, Ironside, Assured Conquest, Discipline, Anchor, Smackdown
 
 ### Squire (Squire)
 
@@ -679,24 +675,6 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Colossus, Onslaught, Alert, Backstabber
 
-### Squire (Squire Guest)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | 9 | 80 | 120 | 120 | 75 | 60 | 20 | 15 | 0 / 0 | 300 |
-
-**Perks:** Recover, Rotation, Footwork, Fast Adaption, Colossus, Onslaught, Alert, Backstabber, Overwhelm, Signature Move, Flux, Flurry of Blows
-
-### Squire (Squire Low)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 60 | 9 | 80 | 120 | 120 | 65 | 60 | 10 | 15 | 0 / 0 | 275 |
-
-**Perks:** Recover, Rotation, Footwork
-
-**Legendary:** Colossus, Onslaught, Alert, Backstabber
-
 ### Squire (Squire Normal)
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
@@ -707,7 +685,25 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Colossus, Onslaught, Alert, Backstabber
 
-### Standard Bearer
+### Squire Guest
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 80 | 9 | 80 | 120 | 120 | 75 | 60 | 20 | 15 | 0 / 0 | 300 |
+
+**Perks:** Recover, Rotation, Footwork, Fast Adaption, Colossus, Onslaught, Alert, Backstabber, Overwhelm, Signature Move, Flux, Flurry of Blows
+
+### Squire Low
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 60 | 9 | 80 | 120 | 120 | 65 | 60 | 10 | 15 | 0 / 0 | 275 |
+
+**Perks:** Recover, Rotation, Footwork
+
+**Legendary:** Colossus, Onslaught, Alert, Backstabber
+
+### Standard Bearer Guest
 
 **Perks:** Captain, Brawny, Inspiring Presence, Rotation, Recover, Assured Conquest, Back to Basics, Battle Forged, Fortified Mind, Push Forward, Hold the Line, Spec Polearm, Nimble, Clarity
 
@@ -721,29 +717,13 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Relentless
 
+### Zweihander Guest
+
+**Perks:** Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Spec Sword, Assured Conquest, Ironside, Colossus, Feint, Relentless, Battle Flow, Balance, Lithe, Steadfast
+
 ## Greenskins
 
-### Goblin Caballero
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 105 | 13 | 75 | 160 | 135 | 85 | 75 | 20 | 20 | 0 / 0 | 450 |
-
-**Perks:** Backstabber, Battle Rhapsody, Dodge, Relentless, Head Hunter, Duelist, Flux, Lone Wolf
-
-**Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
-
-### Goblin Chasseur
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 105 | 13 | 75 | 160 | 135 | 85 | 60 | 20 | 20 | 0 / 0 | 450 |
-
-**Perks:** Backstabber, Battle Rhapsody, Dodge, Relentless, Head Hunter, Duelist, Flux, Lone Wolf
-
-**Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
-
-### Goblin Fighter
+### Goblin Rider 00
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,7 +733,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
 
-### Goblin Gendarme
+### Goblin Rider 01
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,7 +743,27 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
 
-### Goblin Ranger
+### Goblin Rider 02
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 105 | 13 | 75 | 160 | 135 | 85 | 60 | 20 | 20 | 0 / 0 | 450 |
+
+**Perks:** Backstabber, Battle Rhapsody, Dodge, Relentless, Head Hunter, Duelist, Flux, Lone Wolf
+
+**Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
+
+### Goblin Rider 03
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 105 | 13 | 75 | 160 | 135 | 85 | 75 | 20 | 20 | 0 / 0 | 450 |
+
+**Perks:** Backstabber, Battle Rhapsody, Dodge, Relentless, Head Hunter, Duelist, Flux, Lone Wolf
+
+**Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
+
+### Goblin Rider 04
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -773,7 +773,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Fast Adaption, Overwhelm, Crippling Strikes, Push the Advantage
 
-### Goblin Warrior
+### Goblinwarrior
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,7 +813,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Battle Forged, Onslaught, Overwhelm, Colossus
 
-### Orc Slaughterer
+### Orc Vanguard
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,33 +835,13 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 ## Undead
 
-### Ancient Praetoriani (Skeleton)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | 9 | 120 | 130 | 75 | 80 | 0 | 10 | 10 | 20 / 20 | 600 |
-
-**Perks:** Reach Advantage, Fearsome, Steel Brow, Crippling Strikes, Coup De Grace, Ironside
-
-**Legendary:** Shield Expert, Battle Forged, Hold Out, Slaughterer
-
-### Ancient Praetoriani (Skeleton Pol)
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | 9 | 120 | 130 | 75 | 80 | 0 | 10 | 10 | 20 / 20 | 600 |
-
-**Perks:** Reach Advantage, Fearsome, Steel Brow, Crippling Strikes, Coup De Grace, Ironside, Battle Forged
-
-**Legendary:** Hold Out, Fast Adaption, Backstabber, Slaughterer
-
 ### Kriegsgeist
 
 **Perks:** Spec Spear, Spec Polearm, Fast Adaption, Steel Brow, Fearsome, Footwork, Freedom of Movement, Battleheart
 
 **Legendary:** Devastating Strikes, Crippling Strikes, Bloody Harvest, Colossus
 
-**Drops:** **Specter's Requiem**
+**Drops:** Legendary Spear
 
 ### Necro Ghost Praetorian Boss Fragment
 
@@ -879,31 +859,51 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Anticipation, Nimble
 
-### Wiederganger (Zombie Arbalester)
+### Skeleton
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 80 | 9 | 120 | 130 | 75 | 80 | 0 | 10 | 10 | 20 / 20 | 600 |
+
+**Perks:** Reach Advantage, Fearsome, Steel Brow, Crippling Strikes, Coup De Grace, Ironside
+
+**Legendary:** Shield Expert, Battle Forged, Hold Out, Slaughterer
+
+### Skeleton Pol
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 80 | 9 | 120 | 130 | 75 | 80 | 0 | 10 | 10 | 20 / 20 | 600 |
+
+**Perks:** Reach Advantage, Fearsome, Steel Brow, Crippling Strikes, Coup De Grace, Ironside, Battle Forged
+
+**Legendary:** Hold Out, Fast Adaption, Backstabber, Slaughterer
+
+### Zombie Arbalester
 
 **Perks:** Fearsome, Backstabber, Bullseye, Brawny, Rotation, Recover, Battle Forged, Assured Conquest
 
 **Legendary:** Back to Basics, Ballistics, Point Blank, Crippling Strikes, Nimble, Berserk, Clarity
 
-### Wiederganger (Zombie Billman)
+### Zombie Billman
 
 **Perks:** Fearsome, Backstabber, Battle Forged, Brawny, Reach Advantage, Rotation, Recover, Assured Conquest
 
 **Legendary:** Back to Basics, Clarity, Smackdown, Anticipation
 
-### Wiederganger (Zombie Footman)
+### Zombie Footman
 
 **Perks:** Fearsome, Backstabber, Shield Expert, Battle Forged, Brawny, Rotation, Recover, Assured Conquest
 
 **Legendary:** Shield Mastery, Smashing Shields, Shield Bash, Colossus, Return Favor, Ironside, Clarity
 
-### Wiederganger (Zombie Zweihander)
+### Zombie Zweihander
 
 **Perks:** Fearsome, Backstabber, Battle Forged, Brawny, Reach Advantage, Lone Wolf, Anticipation, Crippling Strikes, Rotation, Recover, Spec Sword, Assured Conquest, Ironside
 
 **Legendary:** Colossus, Relentless, Battle Flow
 
-### Yaksha
+### Zombieswordmaster
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,65 +915,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 ## Dryads
 
-### Avatar tail
-
-**Perks:** Pathfinder, Hold Out, Fearsome, Ironside, Dodge, Steel Brow, Anticipation
-
-**Legendary:** Muscularity, Battle Flow, Stalwart
-
-### Briarwalker
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 125 | 9 | 130 | 245 | 35 | 75 | 0 | 5 | 5 | 0 / 0 | 450 |
-
-**Perks:** Second Wind, Pathfinder, Steel Brow, Hair Splitter, Head Hunter, Battle Forged, Hold Out
-
-**Legendary:** Honoured Heritage
-
-### Dryad Lindy
-
-**Perks:** Pathfinder, Hold Out, Fearsome, Ironside, Dodge, Steel Brow, Anticipation, Nggh Lindwurm Acid, Nggh Lindwurm Body
-
-**Legendary:** Muscularity, Battle Flow, Stalwart
-
-### Dryad Sentinel
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 85 | 9 | 100 | 245 | 35 | 60 | 0 | 5 | 5 | 0 / 0 | 300 |
-
-**Perks:** Pathfinder, Crippling Strikes, Brawny, Shield Expert, Hold Out
-
-### Grove Guardian
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 400 | 9 | 200 | 450 | 100 | 100 | 0 | 30 | 10 | 200 / 150 | 2000 |
-
-**Perks:** Berserk, Coup De Grace, Crippling Strikes, Hold Out, Fast Adaption, Fearsome, Lone Wolf
-
-**Legendary:** Battle Forged, Colossus, Killing Frenzy, Battleheart
-
-**Drops:** **Nature's Judgement**
-
-### Sylvan Sage
-
-| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 145 | 9 | 150 | 300 | 45 | 70 | 70 | -5 | -5 | 0 / 0 | 625 |
-
-**Perks:** Second Wind, Pathfinder, Steel Brow, Crippling Strikes, Brawny, Lithe, Hold Out
-
-**Legendary:** Honoured Heritage
-
-### Thicket Stalker
-
-**Perks:** Pathfinder, Dodge, Relentless, Nggh Serpent Bite, Nggh Serpent Drag, Nggh Serpent Giant, Nggh Serpent Venom
-
-**Legendary:** Nimble, Hold Out, Anticipation, Stalwart
-
-### Thornspitter
+### Dryad Archer
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,13 +925,55 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Ballistics
 
-### Verdant Hound
+### Dryad Boss
 
-**Perks:** Pathfinder, Dodge, Backstabber, Nggh Wolf Bite, Nggh Wolf Enrage, Nggh Wolf Rabies, Nggh Wolf Thick Hide
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 400 | 9 | 200 | 450 | 100 | 100 | 0 | 30 | 10 | 200 / 150 | 2000 |
 
-**Legendary:** Anticipation, Ironside, Stalwart
+**Perks:** Berserk, Coup De Grace, Crippling Strikes, Hold Out, Fast Adaption, Fearsome, Lone Wolf
 
-### Wildcaller
+**Legendary:** Battle Forged, Colossus, Killing Frenzy, Battleheart
+
+**Drops:** Legendary Hammer
+
+### Dryad Grunt
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 85 | 9 | 100 | 245 | 35 | 60 | 0 | 5 | 5 | 0 / 0 | 300 |
+
+**Perks:** Pathfinder, Crippling Strikes, Brawny, Shield Expert, Hold Out
+
+### Dryad Lindy
+
+**Perks:** Pathfinder, Hold Out, Fearsome, Ironside, Dodge, Steel Brow, Anticipation, Nggh Lindwurm Acid, Nggh Lindwurm Body
+
+**Legendary:** Muscularity, Battle Flow, Stalwart
+
+### Dryad Lindy Tail
+
+**Perks:** Pathfinder, Hold Out, Fearsome, Ironside, Dodge, Steel Brow, Anticipation
+
+**Legendary:** Muscularity, Battle Flow, Stalwart
+
+### Dryad Shaman
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 145 | 9 | 150 | 300 | 45 | 70 | 70 | -5 | -5 | 0 / 0 | 625 |
+
+**Perks:** Second Wind, Pathfinder, Steel Brow, Crippling Strikes, Brawny, Lithe, Hold Out
+
+**Legendary:** Honoured Heritage
+
+### Dryad Snake
+
+**Perks:** Pathfinder, Dodge, Relentless, Nggh Serpent Bite, Nggh Serpent Drag, Nggh Serpent Giant, Nggh Serpent Venom
+
+**Legendary:** Nimble, Hold Out, Anticipation, Stalwart
+
+### Dryad Tamer
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -997,11 +981,27 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Pathfinder, Crippling Strikes, Brawny, Hold Out, Lithe
 
-### Woodland Protector
+### Dryad Unhold
 
 **Perks:** Pathfinder, Battering Ram, Hold Out, Steel Brow
 
 **Legendary:** Crippling Strikes, Last Stand, Stalwart
+
+### Dryad Warrior
+
+| HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 125 | 9 | 130 | 245 | 35 | 75 | 0 | 5 | 5 | 0 / 0 | 450 |
+
+**Perks:** Second Wind, Pathfinder, Steel Brow, Hair Splitter, Head Hunter, Battle Forged, Hold Out
+
+**Legendary:** Honoured Heritage
+
+### Dryad Wolf
+
+**Perks:** Pathfinder, Dodge, Backstabber, Nggh Wolf Bite, Nggh Wolf Enrage, Nggh Wolf Rabies, Nggh Wolf Thick Hide
+
+**Legendary:** Anticipation, Ironside, Stalwart
 
 ## Beasts and others
 
@@ -1025,7 +1025,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Battle Forged, Killing Frenzy
 
-### Death Knight
+### Deathknight
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,7 +1035,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Nine Lives, Onslaught, Overwhelm
 
-### Fallen Betrayer
+### Fallenbetrayer
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
