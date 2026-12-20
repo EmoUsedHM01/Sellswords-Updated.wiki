@@ -285,7 +285,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Anticipation, Fast Adaption, Nimble, Flux, Ambidextrous, Net Mastery, Quick Hands, Duelist, Crippling Strikes, Dodge, Berserk, Overwhelm, Pathfinder, Footwork, Recover, Relentless, Perfect Fit, Second Wind, Ironside, Adrenaline, Freedom of Movement, Assured Conquest, Alert
 
-**Legendary:** Escape Artist, Discipline
+**Legendary:** Discipline
 
 ### Hashshashin High
 
@@ -295,7 +295,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Anticipation, Fast Adaption, Nimble, Flux, Ambidextrous, Net Mastery, Quick Hands, Crippling Strikes, Coup De Grace, Dodge, Berserk, Overwhelm, Pathfinder, Footwork, Recover, Relentless, Perfect Fit, Second Wind, Fearsome, Lone Wolf, Onslaught, Ironside, Special Fatigue, Adrenaline, Freedom of Movement, Assured Conquest, Alert, Last Stand
 
-**Legendary:** Discipline, Nine Lives, Escape Artist, Battleheart
+**Legendary:** Discipline, Nine Lives, Battleheart
 
 ### Hashshashin Low
 
@@ -379,7 +379,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | 9 | 90 | 145 | 150 | 95 | 60 | 35 | 15 | 20 / 85 | 800 |
 
-**Perks:** Brawny, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Shield Expert, Armor Mastery Heavy, Ironside, Duelist, Second Wind, Smackdown, Backstabber, Escape Artist, Relentless, Muscularity, Colossus
+**Perks:** Brawny, Fast Adaption, Crippling Strikes, Coup De Grace, Battle Forged, Shield Expert, Armor Mastery Heavy, Ironside, Duelist, Second Wind, Smackdown, Backstabber, Freedom of Movement, Relentless, Muscularity, Colossus
 
 **Legendary:** Last Stand, Lone Wolf
 
@@ -531,7 +531,7 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Perks:** Brawny, Battle Forged, Fast Adaption, Backstabber, Overwhelm, Rotation, Recover, Rebound, Footwork, Colossus, Battleheart, Balance, Crippling Strikes, Coup De Grace, Relentless, Pathfinder, Hold Out, Lone Wolf, Assured Conquest, Berserk
 
-**Legendary:** Battlerhaposdy, Steel Brow, Lithe, Escape Artist, In the Zone, Perfect Fit
+**Legendary:** Battlerhaposdy, Steel Brow, Lithe, Freedom of Movement, In the Zone, Perfect Fit
 
 ### Sellsword Lieutenant
 
