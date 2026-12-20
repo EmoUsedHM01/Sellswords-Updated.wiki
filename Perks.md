@@ -586,28 +586,6 @@ Protect your allies with your shield!
 
 **Used by enemies:** Sellsword Tank, Sellswordveteran Tank
 
-### Thriving in Chaos
-
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_tic.png" width="48"/>
-
-Learn to master the chaos of battle.
-
-**Passive:**
-
-- Always set morale state to **Wavering** at start of each turn.
-
-- Gain **+5** Melee Skill for each negative status effect you have, such as **Dazed**, **Staggered**, **Poisoned**, **Debilitated** and **Bleeding**.
-
-- Gain **+5** Melee Defense for every Injury you have, including permament ones.
-
-- Gain **+5** Resolve for every **33%** of missing Hitpoints.
-
-- Gain **+5** Initiative for every **33%** of accumulated Fatigue.
-
-- If all the above conditions are met at least once, gain an additional **+15%** total damage and damage reduction.
-
-**Found in:** Martyr tree, tier 2
-
 ### Too Stubborn to Die
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_hitpoints.png" width="48"/>
