@@ -6,9 +6,9 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | --- | --- |
 | 1 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_wither.png" width="24"/> Wither |
 | 2 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_roots.png" width="24"/> Roots |
-| 3 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_forest_blessing.png" width="24"/> Blessing of the Forest |
+| 3 | Blessing of the Forest |
 | 4 | - |
-| 5 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_insect_swarm.png" width="24"/> Insect Swarm<br><img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_natural_regrowth.png" width="24"/> Natural Regrowth |
+| 5 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_insect_swarm.png" width="24"/> Insect Swarm<br>Natural Regrowth |
 | 6 | - |
 | 7 | - |
 
@@ -17,12 +17,12 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | Tier | Perks |
 | --- | --- |
 | 1 | - |
-| 2 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_summon_wolf.png" width="24"/> Call Verdant Hound |
-| 3 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_summon_snake.png" width="24"/> Conjure Thicket Stalker |
+| 2 | Call Verdant Hound |
+| 3 | Conjure Thicket Stalker |
 | 4 | - |
 | 5 | - |
 | 6 | - |
-| 7 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_summon_unhold.png" width="24"/> Beckon Woodland Protector |
+| 7 | Beckon Woodland Protector |
 
 ## Firearm
 
@@ -31,9 +31,9 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | Tier | Perks |
 | --- | --- |
 | 1 | - |
-| 2 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_take_aim.png" width="24"/> Take Aim |
+| 2 | Take Aim |
 | 3 | - |
-| 4 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_mastery_firearm.png" width="24"/> Firearm Mastery |
+| 4 | Firearm Mastery |
 | 5 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_heightened_reflexes.png" width="24"/> Heightened Reflexes<br><img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_keen_eyesight.png" width="24"/> Keen Eyesight |
 | 6 | - |
 | 7 | - |
@@ -118,7 +118,7 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | 2 | - |
 | 3 | - |
 | 4 | - |
-| 5 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_block.png" width="24"/> Block Training |
+| 5 | Block Training |
 | 6 | - |
 | 7 | - |
 
@@ -140,14 +140,14 @@ Special perks are not part of a normal perk tree. A new recruit has a small chan
 
 | Perk | Tier | Chance | |
 | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_bruiser.png" width="24"/> Bruiser | 2 | 30% | *Experience in street fighting made him very skilled in grappling.* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_fatigue.png" width="24"/> Cycled Breathing | 7 | 1% | *A Waking Chant* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangeddefense.png" width="24"/> Evasive Maneuvers | 7 | 1% | *Wrong Door* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_initiative.png" width="24"/> In Delay, There Lies No Plenty | 7 | 1% | *In Delay There Lies No Plenty* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_resolve.png" width="24"/> Once More Into the Breach | 7 | 1% | *Once More Unto the Breach* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangedskill.png" width="24"/> The Ace of Aces | 7 | 1% | *Ace of Aces* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_hitpoints.png" width="24"/> Too Stubborn to Die | 7 | 1% | *Too Stubborn to Die* |
-| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_meleeskill.png" width="24"/> Unpredictible Attacker | 7 | 1% | *Strive for Perfection* |
+| Bruiser | 2 | 30% | *Experience in street fighting made him very skilled in grappling.* |
+| Cycled Breathing | 7 | 1% | *A Waking Chant* |
+| Evasive Maneuvers | 7 | 1% | *Wrong Door* |
+| In Delay, There Lies No Plenty | 7 | 1% | *In Delay There Lies No Plenty* |
+| Once More Into the Breach | 7 | 1% | *Once More Unto the Breach* |
+| The Ace of Aces | 7 | 1% | *Ace of Aces* |
+| Too Stubborn to Die | 7 | 1% | *Too Stubborn to Die* |
+| Unpredictible Attacker | 7 | 1% | *Strive for Perfection* |
 
 
 ---
