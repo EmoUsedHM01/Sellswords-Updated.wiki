@@ -370,6 +370,28 @@ You know not what incense the Grand Diviner used to fuel his mad visions, but it
 | Value | 15000 |
 | Skills | Censer Strike, Lash, Censer Castigate |
 
+### King Gob's Big Chukka
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/ranged/ssu_legendary_crossbow.png"/>
+
+The Crossbow of Legend,
+
+**King Gob's Big Chukka** is an oversized goblin contraption of wood, sinew, and spite. Instead of bolts, its cradle hurls spiked bolas slick with poison, tangling the legs of whatever is unlucky enough to be in front of it.
+
+| | |
+| --- | --- |
+| Type | Crossbow, Two-Handed |
+| Damage | 55 - 75 |
+| Effective against armour | 120% |
+| Ignores armour | 60% |
+| Range | 7 |
+| Ammo | 5 |
+| Durability | 1 |
+| Weight | -10 |
+| Value | 15000 |
+| Skills | Shoot Bolas, Reload Bolas, Improvised Strike |
+| Dropped by | Goblin King |
+
 ### Nature's Judgement
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_hammer.png"/>

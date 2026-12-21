@@ -46,7 +46,7 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 ## Necro Kriegsgeist
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_necro_entities/location/ruins_undead_stronghold.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_undead/location/ruins_undead_stronghold.png"/>
 
 **Distance from settlements:** at least 30 tiles
 
@@ -54,7 +54,7 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 ## Dryad Tree
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_dryad_entities/world_entity/location/dryad_legendary_location.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_dryad/world_entity/location/dryad_legendary_location.png"/>
 
 **Terrain:** Forest, Leave Forest, Autumn Forest
 

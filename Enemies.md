@@ -723,6 +723,12 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 ## Greenskins
 
+### Goblin King
+
+**Perks:** Ballistics, Executioner, Crippling Strikes
+
+**Drops:** Legendary Crossbow
+
 ### Goblin Rider 00
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
@@ -1004,6 +1010,10 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 **Legendary:** Anticipation, Ironside, Stalwart
 
 ## Beasts and others
+
+### Afarit Ifrit
+
+### Afarit Ifrit Medium
 
 ### Brigand
 
