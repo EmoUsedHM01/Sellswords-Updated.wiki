@@ -186,23 +186,6 @@ A huge two-handed blade with a rough, jagged edge. The Orcs use this for carving
 
 ## Named weapons
 
-### Grimwar's Staff
-
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_staff_01.png"/>
-
-A sturdy staff with a crystal ball on its tip, it catches the light in mysterious ways.
-
-| | |
-| --- | --- |
-| Damage | 35 - 40 |
-| Effective against armour | 30% |
-| Ignores armour | 90% |
-| Range | 2 |
-| Durability | 120 |
-| Weight | -6 |
-| Value | 6666 |
-| Skills | Bash, Knock Out, Staff Sweep, Riposte |
-
 ### Named Arquebus
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/ranged/ssu_arquebus_named_01.png"/>
