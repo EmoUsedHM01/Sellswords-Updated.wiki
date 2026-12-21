@@ -110,18 +110,6 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | 6 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_necro_skeleton_reconstruction.png" width="24"/> Boneforge Mastery |
 | 7 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/perks/perk_30.png" width="24"/> Indomitable |
 
-## Special Perks
-
-| Tier | Perks |
-| --- | --- |
-| 1 | - |
-| 2 | - |
-| 3 | - |
-| 4 | - |
-| 5 | - |
-| 6 | - |
-| 7 | - |
-
 ## Wiederganger
 
 | Tier | Perks |
