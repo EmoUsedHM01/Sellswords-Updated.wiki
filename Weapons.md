@@ -134,7 +134,7 @@ A rough yet sturdy patchwork spear used by Orc Young. Not well suited for human 
 
 ### Orc Bone Stave
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_bone_staff_70x140.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_bone_staff.png"/>
 
 A strange ritualistic bone tipped staff used by the spiritualists of the Orcs. Despite being made from mundane materials, you swear you can feel something otherworldly about it.
 
@@ -342,7 +342,7 @@ A massive, crudely sharpened shard of metal that makes up for its stunted length
 
 ### Bloodfang Twinblade
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_bone_cleaver.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_cleaver.png"/>
 
 The Cleaver of Legend,
 
@@ -389,7 +389,7 @@ You know not what incense the Grand Diviner used to fuel his mad visions, but it
 
 ### Nature's Judgement
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_earth_hammer.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_hammer.png"/>
 
 The Hammer of Legend,
 
@@ -434,7 +434,7 @@ Very curiously, however, blood never seems to dry if it rests upon the obsidian.
 
 ### Reproach of the Old Gods
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_lightning_sword.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_sword.png"/>
 
 The Sword of Legend,
 
@@ -457,7 +457,7 @@ Held to the touch, one cannot tell if they are being burned or chilled. Magic or
 
 ### Specter's Requiem
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_ghost_spear.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_spear.png"/>
 
 The Spear of Legend,
 
@@ -479,7 +479,7 @@ The Spear of Legend,
 
 ### Winter's Touch, the Ijirok's Remembrance
 
-<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_ice_axe.png"/>
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_axe.png"/>
 
 The Axe of Legend,
 
