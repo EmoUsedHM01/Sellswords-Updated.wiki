@@ -139,4 +139,4 @@ Special perks are not part of a normal perk tree. A character who has 3 stars in
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.1.0), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.1), edit buildscript/wiki instead of the wiki.*

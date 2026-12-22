@@ -306,4 +306,4 @@ The chance is per kill and is multiplied by the number of Anatomists in the comp
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.1.0), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.1), edit buildscript/wiki instead of the wiki.*

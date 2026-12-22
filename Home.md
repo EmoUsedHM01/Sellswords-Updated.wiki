@@ -2,9 +2,9 @@
 
 ![Sellswords Updated](https://github.com/user-attachments/assets/49ab3638-3ba4-4590-82d3-327f9fcc1224)
 
-Welcome to the overhaul/rework that is Sellswords Updated (SSU), version 9.1.0. This mod is a comprehensive overhaul and update of Chiru's original Sellswords mod. It includes full translations, updated graphics and brushes, new content, and enhanced compatibility with other modern mods.
+Welcome to the overhaul/rework that is Sellswords Updated (SSU), version 9.1.1. This mod is a comprehensive overhaul and update of Chiru's original Sellswords mod. It includes full translations, updated graphics and brushes, new content, and enhanced compatibility with other modern mods.
 
-**Download:** [latest release](https://github.com/EmoUsedHM01/Sellswords-Updated/releases). SSU 9.1.0 needs Legends 20.0.9 or newer, see [Installation](Installation).
+**Download:** [latest release](https://github.com/EmoUsedHM01/Sellswords-Updated/releases). SSU 9.1.1 needs Legends 20.0.9 or newer, see [Installation](Installation).
 
 For the latest builds and other info, check the pinned messages in the [Legends Discord SSU submod channel](https://discord.com/channels/547043336465154049/1156535917276844083).
 New to Sellswords? You can find Chiru's original version [here](https://www.nexusmods.com/battlebrothers/mods/606).
