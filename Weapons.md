@@ -435,7 +435,7 @@ Its construction is entwined with living roots and mystical runes that glow with
 | Durability | 1 |
 | Weight | -18 |
 | Value | 15000 |
-| Skills | Earth Hammer Smite, Shatter, Split Shield, Obliterate |
+| Skills | Shatter, Split Shield, Obliterate |
 | Dropped by | Grove Guardian |
 
 ### Obsidian Dagger
@@ -501,7 +501,7 @@ The Spear of Legend,
 | Durability | 1 |
 | Weight | 0 |
 | Value | 15000 |
-| Skills | Ghost Spear Strike, Jab, Reap |
+| Skills | Ghost Spear Strike, Reap |
 | Dropped by | Kriegsgeist |
 
 ### Winter's Touch, the Ijirok's Remembrance

@@ -91,4 +91,4 @@ The armour, helmets and armour layers Sellswords Updated adds.
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.1.0), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.1), edit buildscript/wiki instead of the wiki.*
