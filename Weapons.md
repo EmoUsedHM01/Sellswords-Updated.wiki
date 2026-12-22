@@ -323,6 +323,27 @@ A massive, crudely sharpened shard of metal that makes up for its stunted length
 
 ## Legendary weapons
 
+### Blessings of Afarit
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/ranged/ssu_legendary_sling.png"/>
+
+The Sling of Legend,
+
+**Blessings of Afarit** is a plain southern sling, worn smooth by generations of hands. The soul of the desert itself answers its stones, for where they land sand rises and takes forme.
+
+| | |
+| --- | --- |
+| Type | Sling, One-Handed |
+| Damage | 45 - 60 |
+| Effective against armour | 90% |
+| Ignores armour | 50% |
+| Chance to hit head | +15% |
+| Range | 6 |
+| Durability | 1 |
+| Weight | -3 |
+| Value | 15000 |
+| Skills | Afarit Stone |
+
 ### Bloodfang Twinblade
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/items/weapons/melee/ssu_legendary_cleaver.png"/>
