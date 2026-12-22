@@ -87,7 +87,7 @@ A sturdy staff crafted by Dryads from their sacred Heartwood. When exposed to bl
 
 | | |
 | --- | --- |
-| Damage | 35 - 50 |
+| Damage | 20 - 35 |
 | Effective against armour | 30% |
 | Ignores armour | 90% |
 | Range | 2 |
@@ -140,7 +140,7 @@ A strange ritualistic bone tipped staff used by the spiritualists of the Orcs. D
 
 | | |
 | --- | --- |
-| Damage | 45 - 65 |
+| Damage | 55 - 75 |
 | Effective against armour | 160% |
 | Ignores armour | 35% |
 | Shield damage | 48 |
