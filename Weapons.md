@@ -343,6 +343,7 @@ The Sling of Legend,
 | Weight | -3 |
 | Value | 15000 |
 | Skills | Afarit Stone |
+| Dropped by | Holy Leader |
 
 ### Bloodfang Twinblade
 

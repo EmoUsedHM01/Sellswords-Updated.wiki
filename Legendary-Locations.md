@@ -70,6 +70,18 @@ The legendary locations Sellswords Updated adds. Each one appears once per campa
 
 **Loot:** Ancient Green Wood, Glowing Resin, Heart of the Forest, Ancient Wood, Ancient Scroll
 
+## Oasis Paradise
+
+<img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/unpacked_brushes/ssu_nomad/world_entity/location/nomad_legendary_location.png"/>
+
+*A green oasis ringed by walls of rock, with a great stone monument rising from the middle of it. Figures kneel in the sand around its base.*
+
+**Terrain:** Desert, Oasis
+
+**Distance from settlements:** at least 20 tiles
+
+**Loot:** Glittering Rock, Uncut Gems, Incense, Silk, Ancient Gold Coins
+
 ## Other locations
 
 ### Bandit Camp

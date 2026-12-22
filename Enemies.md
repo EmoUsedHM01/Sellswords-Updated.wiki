@@ -331,6 +331,12 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 
 **Legendary:** Ravager, Feint, Ironside, Bloody Harvest, Lone Wolf
 
+### Holy Leader
+
+**Perks:** Bullseye, Anticipation, Perfect Fit, Ballistics, Heightened Reflexes
+
+**Drops:** **Blessings of Afarit**
+
 ### Honorary Knight
 
 | HP | AP | Resolve | Fatigue | Initiative | Melee Skill | Ranged Skill | Melee Defense | Ranged Defense | Armour (head / body) | XP |
@@ -418,6 +424,10 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 | 80 | 9 | 90 | 130 | 105 | 70 | 50 | 10 | 10 | 0 / 0 | 400 |
 
 **Perks:** Fast Adaption, Crippling Strikes, Berserk, Pathfinder, Brawny, Recover, Relentless, Steel Brow, Ironside, Assured Conquest, Discipline, Anchor, Smackdown
+
+### Nomad Blessed
+
+**Perks:** Tumble
 
 ### Nomad Scavenger
 
@@ -1012,6 +1022,10 @@ Every enemy Sellswords Updated adds. Stats are the base values before difficulty
 ## Beasts and others
 
 ### Afarit Ifrit Medium
+
+### Afarit, Desert's Soul
+
+**Perks:** Battle Forged, Clarity
 
 ### Blessed Ifrit
 
