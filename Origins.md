@@ -148,6 +148,22 @@ Constant conflict between city states and nomads makes for good business. The bu
 
 **Captives:** Indebted earn 10% more experience, are capped at level 8, and will die if struck down. However, they are 50% cheaper to buy in towns.
 
+### Militia
+
+It started as a ragtag militia made up of anyone brave or desperate enough to volunteer for defending their homes, but has grown into a small army. An army that needs to be fed each day.
+
+**Peasant Army:** Start with a roster of 12 poorly equipped peasants.
+
+**Human Wave:** Take up to **22** men into battle at once, with no need to build renown.
+
+**Dirty Peasants:** Can only hire lowborn peasants.
+
+**Cheap Labour:** Recruits cost **50%** less to hire and maintain.
+
+**Reduced Scaling:** Each member of your company only counts for two thirds of a person in scaling.
+
+**Class Warfare:** Each person you hire gains a hatred of nobles.
+
 ### Trader
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/events/event_41.png"/>
