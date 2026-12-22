@@ -6,9 +6,9 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | --- | --- |
 | 1 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_wither.png" width="24"/> Wither |
 | 2 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_roots.png" width="24"/> Roots |
-| 3 | Blessing of the Forest |
+| 3 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_forest_blessing.png" width="24"/> Blessing of the Forest |
 | 4 | - |
-| 5 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_insect_swarm.png" width="24"/> Insect Swarm<br>Natural Regrowth |
+| 5 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_insect_swarm.png" width="24"/> Insect Swarm<br><img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_natural_regrowth.png" width="24"/> Natural Regrowth |
 | 6 | - |
 | 7 | - |
 
@@ -17,12 +17,12 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | Tier | Perks |
 | --- | --- |
 | 1 | - |
-| 2 | Call Verdant Hound |
-| 3 | Conjure Thicket Stalker |
+| 2 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_summon_wolf.png" width="24"/> Call Verdant Hound |
+| 3 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_summon_snake.png" width="24"/> Conjure Thicket Stalker |
 | 4 | - |
 | 5 | - |
 | 6 | - |
-| 7 | Beckon Woodland Protector |
+| 7 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_dryad_summon_unhold.png" width="24"/> Beckon Woodland Protector |
 
 ## Firearm
 
@@ -31,9 +31,9 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | Tier | Perks |
 | --- | --- |
 | 1 | - |
-| 2 | Take Aim |
+| 2 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_take_aim.png" width="24"/> Take Aim |
 | 3 | - |
-| 4 | Firearm Mastery |
+| 4 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_mastery_firearm.png" width="24"/> Firearm Mastery |
 | 5 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_heightened_reflexes.png" width="24"/> Heightened Reflexes<br><img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_keen_eyesight.png" width="24"/> Keen Eyesight |
 | 6 | - |
 | 7 | - |
@@ -121,6 +121,21 @@ The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are 
 | 5 | - |
 | 6 | <img src="https://raw.githubusercontent.com/Battle-Brothers-Legends/Legends-public/development/gfx/ui/perks/legend_violent_decomposition.png" width="24"/> Infectious Bite |
 | 7 | <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_necro_zombie_fallen_hero.png" width="24"/> Fallen Hero |
+
+## Special perks
+
+Special perks are not part of a normal perk tree. A character who has 3 stars in a talent gets the perk of that talent added to tier 7 of their perk tree.
+
+| Perk | Talent |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_fatigue.png" width="24"/> Cycled Breathing | Fatigue |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangeddefense.png" width="24"/> Evasive Maneuvers | Ranged Defense |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_initiative.png" width="24"/> In Delay, There Lies No Plenty | Initiative |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_resolve.png" width="24"/> Once More Into the Breach | Resolve |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_rangedskill.png" width="24"/> The Ace of Aces | Ranged Skill |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_hitpoints.png" width="24"/> Too Stubborn to Die | Hitpoints |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_meleedefense.png" width="24"/> Total Cover | Melee Defense |
+| <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/gfx/ui/perks/ssu_special_meleeskill.png" width="24"/> Unpredictible Attacker | Melee Skill |
 
 
 ---
