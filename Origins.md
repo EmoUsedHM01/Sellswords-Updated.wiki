@@ -42,17 +42,15 @@ After what felt like an eternity dedicated to research, you finally feel ready t
 
 **Terrible reputation:** Recruits cannot hate the undead, relationships are poor with all factions and degrade slowly each day. Undead are passive towards you, and will steadily return to neutral if relations turn negative.
 
-## Sellswords
+## Veteran Sellswords
 
 <img src="https://raw.githubusercontent.com/EmoUsedHM01/Sellswords-Updated/main/buildscript/wiki/images/gfx/ui/events/event_113.png"/>
 
 Most sellswords were from the upper classes, third sons with little hope of marriage or a home. They were trained in arms, and given their first set of armor, but then sent out to earn their own way. The best became part of an established Lord's menie, the worst died, the in-betweens bounced from pillar to post with the occasional bout of outlawry or perils.
 
-**Versatile and Circumspect:** Everyone in your company begins with **the perk picked in [Mod Settings](Mod-Settings)** (check mod config).
+**Versatile and Circumspect:** Everyone in your company begins with **{1}** (check mod config).
 
-**Mercenary:** All your recruits will have 20% higher daily wages.
-
-**Lifelong Allies:** If all three of your starting men should die, the campaign ends.
+**Mercenary:** Everyone in your company has the Greedy trait and Sellsword recruits are more likely.
 
 ## Changes to Legends origins
 
