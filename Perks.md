@@ -122,7 +122,7 @@ Learn to beat down your opponents.
 
 **Passive:**
 
-- Gain scaling buffs to Fatigue and Armor damage based on the damage from your Mainhand weapon. Every **2** points of maximum damage grants and additional **+1%** Armor damage and **+6%** Fatigue damage.
+- Gain scaling buffs to Fatigue and Armor damage based on the damage from your Mainhand weapon. Every **3** points of maximum damage grants and additional **+1%** Armor damage and **+5%** Fatigue damage.
 
 **Found in:** Vicious tree, tier 3
 
