@@ -176,4 +176,4 @@ You are running a small trading caravan and have most of your crowns invested in
 
 
 ---
-*This page is generated from the mod's scripts (SSU 9.1.5), edit buildscript/wiki instead of the wiki.*
+*This page is generated from the mod's scripts (SSU 9.1.6), edit buildscript/wiki instead of the wiki.*
