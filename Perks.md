@@ -580,7 +580,7 @@ This character is quick to understand the fighting style of their opponents, get
 
 **Passive:**
 
-- Your first melee attack against each enemy, hit or miss, leaves them **Distracted**. This can only happen once per enemy in each battle.
+- Your first melee attack against each enemy leaves them **Distracted** before it is rolled, hit or miss. This can only happen once per enemy in each battle.
 
 - **Distracted** enemies have their damage, Initiative, and Block reduced by **35%** for one turn.
 
